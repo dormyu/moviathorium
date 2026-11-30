@@ -4,16 +4,21 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "catalog:refresh": "node scripts/refresh-catalog.ts",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "pretest": "npm run build",
-    "test": "playwright test"
+    "test": "node --test tests/diary.test.mjs && playwright test"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
     "@types/node": "24.19.4",
     "typescript": "~7.0.2",
     "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "idb": "8.0.4",
+    "preact": "11.2.0"
   }
 }
