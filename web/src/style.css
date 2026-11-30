@@ -24,7 +24,30 @@ p, h1, h2 { margin: 0; }
   border-bottom: 1px solid var(--line);
 }
 
-.wordmark { font-size: 1.35rem; font-weight: 700; }
+.wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+.element {
+  position: relative;
+  margin-inline: .04em;
+  padding: .38em .12em .06em;
+  border: 1px solid currentColor;
+  line-height: .95;
+}
+.element::before {
+  content: attr(data-number);
+  position: absolute;
+  top: .18em;
+  left: .32em;
+  font: 600 .33em/1 "Segoe UI", sans-serif;
+  letter-spacing: 0;
+}
+.molybdenum { color: #31594e; }
+.thorium { color: var(--accent); }
 .masthead a { color: var(--accent); font-size: .9rem; text-underline-offset: .2em; }
 main { max-width: 40rem; margin: clamp(2.5rem, 9vh, 6rem) auto; }
 h1 { font-size: clamp(2.6rem, 8vw, 5rem); font-weight: 400; line-height: 1.08; }
