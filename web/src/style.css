@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f4ed;
+  --ink: #272622;
+  --muted: #655f55;
+  --line: #b9b2a4;
+  --accent: #813b30;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+body { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 4rem); }
+h1, h2, .wordmark { font-family: "PT Serif", Georgia, serif; }
+p, h1, h2 { margin: 0; }
+
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark { font-size: 1.35rem; font-weight: 700; }
+.masthead a { color: var(--accent); font-size: .9rem; text-underline-offset: .2em; }
+main { max-width: 40rem; margin: clamp(2.5rem, 9vh, 6rem) auto; }
+h1 { font-size: clamp(2.6rem, 8vw, 5rem); font-weight: 400; line-height: 1.08; }
+.intro { margin-top: 1rem; color: var(--muted); font-size: 1.1rem; line-height: 1.5; }
+
+article {
+  margin-top: 2rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  background: #fffcf6;
+}
+
+.credits, output { color: var(--muted); font-size: .95rem; }
+h2 { margin-top: .35rem; font-size: clamp(2rem, 5vw, 3rem); font-weight: 400; }
+form { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+legend { margin-bottom: .7rem; padding: 0; font-weight: 600; }
+.choices { display: flex; flex-wrap: wrap; gap: .375rem; }
+.choices label { position: relative; }
+.choices input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.choices span {
+  display: grid;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 .4rem;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: .25rem;
+}
+
+.choices input:hover + span { border-color: var(--accent); }
+.choices input:checked + span { border-color: var(--accent); background: var(--accent); color: white; }
+.choices input:focus-visible + span, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+output { display: block; margin-top: 1rem; line-height: 1.5; }
+
+@media (forced-colors: active) {
+  .choices input:checked + span { outline: 3px solid Highlight; outline-offset: -4px; }
+}
