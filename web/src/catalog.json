@@ -1,0 +1,1348 @@
+{
+  "quiz": [
+    "Q18547944",
+    "Q44578",
+    "Q83495",
+    "Q171048",
+    "Q163872",
+    "Q155653",
+    "Q167726",
+    "Q3521099",
+    "Q25136235",
+    "Q134773"
+  ],
+  "titles": [
+    {
+      "id": "Q18547944",
+      "name": "The Martian",
+      "kind": "movie",
+      "year": 2015,
+      "credit": "Ridley Scott",
+      "genres": [
+        "science fiction film",
+        "survival film",
+        "adventure film",
+        "drama film",
+        "action film"
+      ],
+      "subjects": [
+        "Mars",
+        "exploration of Mars",
+        "human mission to Mars",
+        "astronaut",
+        "solitude",
+        "survival skill",
+        "cooperation",
+        "colonization of Mars"
+      ]
+    },
+    {
+      "id": "Q44578",
+      "name": "Titanic",
+      "kind": "movie",
+      "year": 1997,
+      "credit": "James Cameron",
+      "genres": [
+        "disaster film",
+        "drama film",
+        "romance film",
+        "flashback film",
+        "melodrama",
+        "historical film",
+        "epic film"
+      ],
+      "subjects": [
+        "Titanic",
+        "distinction",
+        "intercultural relationship",
+        "disaster",
+        "forbidden love",
+        "Belle Époque",
+        "shipwrecking",
+        "RMS Titanic maiden voyage",
+        "sinking of the RMS Titanic"
+      ]
+    },
+    {
+      "id": "Q83495",
+      "name": "The Matrix",
+      "kind": "movie",
+      "year": 1999,
+      "credit": "Lana Wachowski, Lilly Wachowski",
+      "genres": [
+        "thriller film",
+        "dystopian film",
+        "cyberpunk",
+        "action thriller",
+        "post-apocalyptic film",
+        "science fiction film",
+        "action film",
+        "film noir",
+        "superhero film"
+      ],
+      "subjects": [
+        "security hacker",
+        "telepresence",
+        "artificial intelligence",
+        "simulation hypothesis"
+      ]
+    },
+    {
+      "id": "Q171048",
+      "name": "Toy Story",
+      "kind": "movie",
+      "year": 1995,
+      "credit": "John Lasseter",
+      "genres": [
+        "buddy film",
+        "fantasy film",
+        "adventure film",
+        "comedy film"
+      ],
+      "subjects": [
+        "toy"
+      ]
+    },
+    {
+      "id": "Q163872",
+      "name": "The Dark Knight",
+      "kind": "movie",
+      "year": 2008,
+      "credit": "Christopher Nolan",
+      "genres": [
+        "action film",
+        "neo-noir",
+        "crime thriller film",
+        "crime film",
+        "superhero film",
+        "drama film",
+        "thriller film"
+      ],
+      "subjects": [
+        "terrorism"
+      ]
+    },
+    {
+      "id": "Q155653",
+      "name": "Spirited Away",
+      "kind": "movie",
+      "year": 2001,
+      "credit": "Hayao Miyazaki",
+      "genres": [
+        "fantasy film",
+        "fantasy anime and manga",
+        "children's film",
+        "coming-of-age film",
+        "isekai",
+        "drama film",
+        "supernatural film"
+      ],
+      "subjects": [
+        "coming-of-age journey",
+        "consumerism",
+        "human-nature relationship",
+        "human-god relationship",
+        "loss",
+        "Japanese mythology"
+      ]
+    },
+    {
+      "id": "Q167726",
+      "name": "Jurassic Park",
+      "kind": "movie",
+      "year": 1993,
+      "credit": "Steven Spielberg",
+      "genres": [
+        "science fiction film",
+        "adventure film",
+        "action film",
+        "thriller film"
+      ],
+      "subjects": [
+        "dinosaur",
+        "amusement park",
+        "cloning",
+        "business ethics",
+        "complex system",
+        "chaos theory"
+      ]
+    },
+    {
+      "id": "Q3521099",
+      "name": "The Grand Budapest Hotel",
+      "kind": "movie",
+      "year": 2014,
+      "credit": "Wes Anderson",
+      "genres": [
+        "comedy film",
+        "drama film",
+        "adventure film",
+        "romance film",
+        "crime film",
+        "tragicomedy"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q25136235",
+      "name": "Get Out",
+      "kind": "movie",
+      "year": 2017,
+      "credit": "Jordan Peele",
+      "genres": [
+        "horror film",
+        "mystery film",
+        "comedy horror",
+        "thriller film"
+      ],
+      "subjects": [
+        "racism",
+        "hypocrisy",
+        "elite",
+        "social exploitation",
+        "dehumanization",
+        "slavery"
+      ]
+    },
+    {
+      "id": "Q134773",
+      "name": "Forrest Gump",
+      "kind": "movie",
+      "year": 1994,
+      "credit": "Robert Zemeckis",
+      "genres": [
+        "coming-of-age film",
+        "flashback film",
+        "comedy film",
+        "drama film",
+        "historical drama",
+        "romantic comedy film",
+        "tragicomedy",
+        "American football film"
+      ],
+      "subjects": [
+        "Vietnam War",
+        "culture of the United States",
+        "history of the United States",
+        "love",
+        "destiny"
+      ]
+    },
+    {
+      "id": "Q2579784",
+      "name": "Gravity",
+      "kind": "movie",
+      "year": 2013,
+      "credit": "Alfonso Cuarón",
+      "genres": [
+        "drama film",
+        "thriller film",
+        "disaster film",
+        "survival film",
+        "techno-thriller",
+        "horror film",
+        "science fiction film"
+      ],
+      "subjects": [
+        "solitude",
+        "adversity"
+      ]
+    },
+    {
+      "id": "Q270215",
+      "name": "Contact",
+      "kind": "movie",
+      "year": 1997,
+      "credit": "Robert Zemeckis",
+      "genres": [
+        "science fiction film",
+        "drama film"
+      ],
+      "subjects": [
+        "extraterrestrial life",
+        "first contact fiction",
+        "relationship between religion and science",
+        "science",
+        "religion",
+        "faith",
+        "communication with extraterrestrial intelligence"
+      ]
+    },
+    {
+      "id": "Q106428",
+      "name": "Apollo 13",
+      "kind": "movie",
+      "year": 1995,
+      "credit": "Ron Howard",
+      "genres": [
+        "docudrama",
+        "adventure film",
+        "drama film",
+        "survival film",
+        "disaster film",
+        "historical film"
+      ],
+      "subjects": [
+        "Apollo 13"
+      ]
+    },
+    {
+      "id": "Q13417189",
+      "name": "Interstellar",
+      "kind": "movie",
+      "year": 2014,
+      "credit": "Christopher Nolan",
+      "genres": [
+        "science fiction film",
+        "adventure film",
+        "dystopian film",
+        "drama film",
+        "time-travel film",
+        "thriller film",
+        "hard science fiction"
+      ],
+      "subjects": [
+        "interstellar travel",
+        "global catastrophic risk",
+        "causal loop",
+        "parent–child relationship",
+        "love"
+      ]
+    },
+    {
+      "id": "Q20382729",
+      "name": "Arrival",
+      "kind": "movie",
+      "year": 2016,
+      "credit": "Denis Villeneuve",
+      "genres": [
+        "drama film",
+        "science fiction film",
+        "thriller film",
+        "mystery film"
+      ],
+      "subjects": [
+        "predestination",
+        "alien language",
+        "first contact fiction",
+        "communication with extraterrestrial intelligence",
+        "linguistics"
+      ]
+    },
+    {
+      "id": "Q103569",
+      "name": "Alien",
+      "kind": "movie",
+      "year": 1979,
+      "credit": "Ridley Scott",
+      "genres": [
+        "horror film",
+        "science fiction film",
+        "thriller film",
+        "body horror film",
+        "science fiction horror film",
+        "adventure film",
+        "fantasy film",
+        "mystery film",
+        "suspense film",
+        "action film",
+        "monster film",
+        "girls with guns",
+        "science fiction action film"
+      ],
+      "subjects": [
+        "extraterrestrial life"
+      ]
+    },
+    {
+      "id": "Q184843",
+      "name": "Blade Runner",
+      "kind": "movie",
+      "year": 1982,
+      "credit": "Ridley Scott",
+      "genres": [
+        "tech noir",
+        "cyberpunk",
+        "thriller film",
+        "neo-noir",
+        "dystopian film",
+        "film noir",
+        "science fiction film",
+        "drama film",
+        "action film",
+        "crime film",
+        "crime drama film",
+        "crime thriller film"
+      ],
+      "subjects": [
+        "android",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "Q91540",
+      "name": "Back to the Future",
+      "kind": "movie",
+      "year": 1985,
+      "credit": "Robert Zemeckis",
+      "genres": [
+        "science fiction film",
+        "adventure film",
+        "comedy film",
+        "teen film",
+        "time-travel film"
+      ],
+      "subjects": [
+        "time travel"
+      ]
+    },
+    {
+      "id": "Q25188",
+      "name": "Inception",
+      "kind": "movie",
+      "year": 2010,
+      "credit": "Christopher Nolan",
+      "genres": [
+        "heist film",
+        "science fiction film",
+        "thriller film",
+        "science fiction action film",
+        "adventure film",
+        "drama film",
+        "mystery film",
+        "action film"
+      ],
+      "subjects": [
+        "telepresence",
+        "dream world"
+      ]
+    },
+    {
+      "id": "Q11621",
+      "name": "E.T. the Extra-Terrestrial",
+      "kind": "movie",
+      "year": 1982,
+      "credit": "Steven Spielberg",
+      "genres": [
+        "science fiction film",
+        "drama film",
+        "children's film",
+        "family film"
+      ],
+      "subjects": [
+        "extraterrestrial life",
+        "homeland",
+        "homesickness",
+        "empathy",
+        "communication",
+        "friendship",
+        "fleeting relationship",
+        "sibling relationship",
+        "family",
+        "flying saucer"
+      ]
+    },
+    {
+      "id": "Q104905",
+      "name": "WALL-E",
+      "kind": "movie",
+      "year": 2008,
+      "credit": "Andrew Stanton",
+      "genres": [
+        "romantic comedy film",
+        "post-apocalyptic film",
+        "science fiction comedy",
+        "adventure film",
+        "flashback film",
+        "children's film",
+        "romance film",
+        "dystopian film",
+        "adventure science fiction",
+        "science fiction film",
+        "comedy film"
+      ],
+      "subjects": [
+        "solitude",
+        "consumerism",
+        "human impact on the environment"
+      ]
+    },
+    {
+      "id": "Q867283",
+      "name": "The Iron Giant",
+      "kind": "movie",
+      "year": 1999,
+      "credit": "Brad Bird",
+      "genres": [
+        "action film",
+        "science fiction film",
+        "comedy drama",
+        "fantasy film",
+        "children's film",
+        "drama film",
+        "adventure film"
+      ],
+      "subjects": [
+        "Cold War",
+        "pacifism",
+        "national security",
+        "first contact fiction",
+        "artificial intelligence",
+        "human bonding"
+      ]
+    },
+    {
+      "id": "Q132863",
+      "name": "Finding Nemo",
+      "kind": "movie",
+      "year": 2003,
+      "credit": "Andrew Stanton, Lee Unkrich",
+      "genres": [
+        "adventure film",
+        "family film",
+        "comedy film",
+        "children's film"
+      ],
+      "subjects": [
+        "fish"
+      ]
+    },
+    {
+      "id": "Q6144664",
+      "name": "Inside Out",
+      "kind": "movie",
+      "year": 2015,
+      "credit": "Pete Docter, Ronnie del Carmen",
+      "genres": [
+        "comedy film",
+        "fantasy film",
+        "family film",
+        "adventure film",
+        "drama film",
+        "comedy drama",
+        "children's film"
+      ],
+      "subjects": [
+        "emotion"
+      ]
+    },
+    {
+      "id": "Q5815826",
+      "name": "Coco",
+      "kind": "movie",
+      "year": 2017,
+      "credit": "Lee Unkrich, Adrian Molina",
+      "genres": [
+        "musical film",
+        "fantasy film",
+        "adventure film",
+        "detective film",
+        "family film",
+        "drama film",
+        "comedy film",
+        "melodrama",
+        "ghost film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q170035",
+      "name": "Ratatouille",
+      "kind": "movie",
+      "year": 2007,
+      "credit": "Brad Bird, Jan Pinkava",
+      "genres": [
+        "buddy film",
+        "coming-of-age film",
+        "flashback film",
+        "comedy drama"
+      ],
+      "subjects": [
+        "French cuisine"
+      ]
+    },
+    {
+      "id": "Q213326",
+      "name": "The Incredibles",
+      "kind": "movie",
+      "year": 2004,
+      "credit": "Brad Bird",
+      "genres": [
+        "superhero film",
+        "action film",
+        "comedy film",
+        "family film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q186572",
+      "name": "Princess Mononoke",
+      "kind": "movie",
+      "year": 1997,
+      "credit": "Hayao Miyazaki",
+      "genres": [
+        "fantasy film",
+        "action film",
+        "drama film",
+        "coming-of-age film",
+        "anti-war film"
+      ],
+      "subjects": [
+        "demon"
+      ]
+    },
+    {
+      "id": "Q39571",
+      "name": "My Neighbor Totoro",
+      "kind": "movie",
+      "year": 1988,
+      "credit": "Hayao Miyazaki",
+      "genres": [
+        "fantasy film",
+        "drama film",
+        "children's film",
+        "supernatural film"
+      ],
+      "subjects": [
+        "childhood",
+        "spirit of nature",
+        "sibling relationship"
+      ]
+    },
+    {
+      "id": "Q127367",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "kind": "movie",
+      "year": 2001,
+      "credit": "Peter Jackson",
+      "genres": [
+        "fantasy film",
+        "adventure film",
+        "action film",
+        "high fantasy"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q174284",
+      "name": "Raiders of the Lost Ark",
+      "kind": "movie",
+      "year": 1981,
+      "credit": "Steven Spielberg",
+      "genres": [
+        "action film",
+        "treasure hunt film"
+      ],
+      "subjects": [
+        "occultism in Nazism",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "Q506418",
+      "name": "The Princess Bride",
+      "kind": "movie",
+      "year": 1987,
+      "credit": "Rob Reiner",
+      "genres": [
+        "romantic comedy film",
+        "fantasy film",
+        "pirate film",
+        "swashbuckler film",
+        "sword and sorcery film",
+        "cinematic fairy tale"
+      ],
+      "subjects": [
+        "sea piracy"
+      ]
+    },
+    {
+      "id": "Q214801",
+      "name": "The Truman Show",
+      "kind": "movie",
+      "year": 1998,
+      "credit": "Peter Weir",
+      "genres": [
+        "science fiction film",
+        "comedy film",
+        "drama film",
+        "tragicomedy",
+        "dystopian film",
+        "dystopian fiction"
+      ],
+      "subjects": [
+        "reality television",
+        "meaning of life"
+      ]
+    },
+    {
+      "id": "Q488655",
+      "name": "Groundhog Day",
+      "kind": "movie",
+      "year": 1993,
+      "credit": "Harold Ramis",
+      "genres": [
+        "comedy film",
+        "romance film",
+        "comedy drama",
+        "fantasy film",
+        "romantic comedy",
+        "science fiction film",
+        "melodrama",
+        "magic realist film"
+      ],
+      "subjects": [
+        "time loop",
+        "Groundhog Day"
+      ]
+    },
+    {
+      "id": "Q595",
+      "name": "The Intouchables",
+      "kind": "movie",
+      "year": 2011,
+      "credit": "Olivier Nakache, Éric Toledano",
+      "genres": [
+        "comedy film",
+        "biographical film",
+        "drama film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q192073",
+      "name": "Little Miss Sunshine",
+      "kind": "movie",
+      "year": 2006,
+      "credit": "Valerie Faris, Jonathan Dayton",
+      "genres": [
+        "comedy film",
+        "drama film",
+        "road movie"
+      ],
+      "subjects": [
+        "dysfunctional family"
+      ]
+    },
+    {
+      "id": "Q270385",
+      "name": "Pride & Prejudice",
+      "kind": "movie",
+      "year": 2005,
+      "credit": "Joe Wright",
+      "genres": [
+        "drama film",
+        "romance film"
+      ],
+      "subjects": [
+        "marriage",
+        "mate choice",
+        "femininity",
+        "rurality",
+        "pride",
+        "prejudice"
+      ]
+    },
+    {
+      "id": "Q659609",
+      "name": "Before Sunrise",
+      "kind": "movie",
+      "year": 1995,
+      "credit": "Richard Linklater",
+      "genres": [
+        "romance film",
+        "drama film"
+      ],
+      "subjects": [
+        "fleeting relationship",
+        "twentysomething",
+        "heterosexual relationship",
+        "travel",
+        "interpersonal relationship",
+        "intimate relationship",
+        "falling in love",
+        "stay abroad"
+      ]
+    },
+    {
+      "id": "Q20856802",
+      "name": "La La Land",
+      "kind": "movie",
+      "year": 2016,
+      "credit": "Damien Chazelle",
+      "genres": [
+        "romance film",
+        "comedy drama",
+        "comedy film",
+        "musical film",
+        "drama film",
+        "dance film"
+      ],
+      "subjects": [
+        "romantic love",
+        "fleeting relationship",
+        "ambition",
+        "career",
+        "goal pursuit",
+        "success",
+        "culture of Los Angeles",
+        "jazz",
+        "acting",
+        "film industry",
+        "music industry",
+        "intimate relationship"
+      ]
+    },
+    {
+      "id": "Q309153",
+      "name": "Singin' in the Rain",
+      "kind": "movie",
+      "year": 1952,
+      "credit": "Gene Kelly, Stanley Donen",
+      "genres": [
+        "romantic comedy film",
+        "musical film",
+        "comedy film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q56881140",
+      "name": "Little Women",
+      "kind": "movie",
+      "year": 2019,
+      "credit": "Greta Gerwig",
+      "genres": [
+        "drama film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q185888",
+      "name": "The Social Network",
+      "kind": "movie",
+      "year": 2010,
+      "credit": "David Fincher",
+      "genres": [
+        "biographical film",
+        "trial film",
+        "drama film"
+      ],
+      "subjects": [
+        "Facebook",
+        "Meta Platforms",
+        "Mark Zuckerberg"
+      ]
+    },
+    {
+      "id": "Q15648198",
+      "name": "Whiplash",
+      "kind": "movie",
+      "year": 2014,
+      "credit": "Damien Chazelle",
+      "genres": [
+        "musical film",
+        "drama film"
+      ],
+      "subjects": [
+        "ambition",
+        "teacher-student relationship",
+        "perfectionism",
+        "power harassment",
+        "music education",
+        "drummer",
+        "jazz",
+        "psychological abuse",
+        "bullying",
+        "success",
+        "rivalry"
+      ]
+    },
+    {
+      "id": "Q190956",
+      "name": "Amadeus",
+      "kind": "movie",
+      "year": 1984,
+      "credit": "Miloš Forman",
+      "genres": [
+        "biographical film",
+        "musical film",
+        "drama film",
+        "flashback film",
+        "period drama film"
+      ],
+      "subjects": [
+        "Wolfgang Amadeus Mozart",
+        "Antonio Salieri"
+      ]
+    },
+    {
+      "id": "Q14918344",
+      "name": "The Imitation Game",
+      "kind": "movie",
+      "year": 2014,
+      "credit": "Morten Tyldum",
+      "genres": [
+        "war film",
+        "biographical film",
+        "drama film",
+        "historical film",
+        "LGBTQ-related film"
+      ],
+      "subjects": [
+        "World War II",
+        "Alan Turing",
+        "cryptanalysis of the Enigma",
+        "homosexuality in the United Kingdom",
+        "homophobia"
+      ]
+    },
+    {
+      "id": "Q21935651",
+      "name": "Dunkirk",
+      "kind": "movie",
+      "year": 2017,
+      "credit": "Christopher Nolan",
+      "genres": [
+        "drama film",
+        "war film",
+        "historical film"
+      ],
+      "subjects": [
+        "Dunkirk evacuation"
+      ]
+    },
+    {
+      "id": "Q160060",
+      "name": "The King's Speech",
+      "kind": "movie",
+      "year": 2010,
+      "credit": "Tom Hooper",
+      "genres": [
+        "biographical film",
+        "drama film",
+        "historical film"
+      ],
+      "subjects": [
+        "stuttering",
+        "George VI"
+      ]
+    },
+    {
+      "id": "Q46551",
+      "name": "The Prestige",
+      "kind": "movie",
+      "year": 2006,
+      "credit": "Christopher Nolan",
+      "genres": [
+        "mystery film",
+        "thriller film",
+        "fantasy film",
+        "drama film",
+        "magic realist film"
+      ],
+      "subjects": [
+        "revenge",
+        "stage magic"
+      ]
+    },
+    {
+      "id": "Q57982486",
+      "name": "Knives Out",
+      "kind": "movie",
+      "year": 2019,
+      "credit": "Rian Johnson",
+      "genres": [
+        "thriller film",
+        "crime film",
+        "mystery film",
+        "drama film",
+        "comedy film"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q218172",
+      "name": "Zodiac",
+      "kind": "movie",
+      "year": 2007,
+      "credit": "David Fincher",
+      "genres": [
+        "crime thriller film",
+        "docudrama",
+        "mystery film",
+        "drama film",
+        "police procedural film"
+      ],
+      "subjects": [
+        "Zodiac Killer",
+        "criminal investigation",
+        "decoding",
+        "evidence"
+      ]
+    },
+    {
+      "id": "Q133654",
+      "name": "The Silence of the Lambs",
+      "kind": "movie",
+      "year": 1991,
+      "credit": "Jonathan Demme",
+      "genres": [
+        "thriller film",
+        "horror film",
+        "psychological horror film",
+        "psychological thriller film",
+        "crime film",
+        "drama film",
+        "police procedural film",
+        "crime thriller film",
+        "crime drama film",
+        "psychological drama film",
+        "LGBTQ-related film"
+      ],
+      "subjects": [
+        "serial killer",
+        "offender profiling"
+      ]
+    },
+    {
+      "id": "Q189505",
+      "name": "Jaws",
+      "kind": "movie",
+      "year": 1975,
+      "credit": "Steven Spielberg",
+      "genres": [
+        "thriller film",
+        "horror film",
+        "adventure film",
+        "suspense film",
+        "science fiction horror film",
+        "survival film",
+        "science fiction film",
+        "natural horror film"
+      ],
+      "subjects": [
+        "great white shark",
+        "shark",
+        "seamanship",
+        "shark attack",
+        "risk management",
+        "social class"
+      ]
+    },
+    {
+      "id": "Q183063",
+      "name": "The Sixth Sense",
+      "kind": "movie",
+      "year": 1999,
+      "credit": "M. Night Shyamalan",
+      "genres": [
+        "horror film",
+        "thriller film",
+        "drama film",
+        "ghost film",
+        "psychological thriller film",
+        "psychological horror film",
+        "mystery film",
+        "psychological drama film",
+        "suspense film"
+      ],
+      "subjects": [
+        "spiritism"
+      ]
+    },
+    {
+      "id": "Q39070473",
+      "name": "A Quiet Place",
+      "kind": "movie",
+      "year": 2018,
+      "credit": "John Krasinski",
+      "genres": [
+        "horror film",
+        "thriller film",
+        "science fiction film",
+        "apocalyptic film",
+        "post-apocalyptic film"
+      ],
+      "subjects": [
+        "global catastrophic risk",
+        "predator",
+        "silence",
+        "alien invasion",
+        "survival",
+        "communication",
+        "death of one's child"
+      ]
+    },
+    {
+      "id": "Q36479",
+      "name": "The Lion King",
+      "kind": "movie",
+      "year": 1994,
+      "credit": "Roger Allers, Rob Minkoff",
+      "genres": [
+        "musical film",
+        "drama film",
+        "adventure film",
+        "family film"
+      ],
+      "subjects": [
+        "lion",
+        "parent–child relationship",
+        "revenge",
+        "friendship",
+        "realm",
+        "romantic love",
+        "death"
+      ]
+    },
+    {
+      "id": "Q47703",
+      "name": "The Godfather",
+      "kind": "movie",
+      "year": 1972,
+      "credit": "Francis Ford Coppola",
+      "genres": [
+        "epic film",
+        "gangster film",
+        "crime film",
+        "drama film",
+        "crime drama film",
+        "historical film",
+        "historical drama film",
+        "suspense film",
+        "crime thriller film",
+        "police procedural film",
+        "thriller film"
+      ],
+      "subjects": [
+        "organized crime"
+      ]
+    },
+    {
+      "id": "Q1079",
+      "name": "Breaking Bad",
+      "kind": "series",
+      "year": 2008,
+      "credit": "Vince Gilligan",
+      "genres": [
+        "crime television series",
+        "drama television series",
+        "thriller television series",
+        "black comedy television series",
+        "contemporary Western film"
+      ],
+      "subjects": [
+        "drug trafficking",
+        "dysfunctional family"
+      ]
+    },
+    {
+      "id": "Q14925221",
+      "name": "Better Call Saul",
+      "kind": "series",
+      "year": 2015,
+      "credit": "Vince Gilligan, Peter Gould",
+      "genres": [
+        "legal drama",
+        "crime television series",
+        "drama fiction",
+        "tragedy"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q101096725",
+      "name": "Severance",
+      "kind": "series",
+      "year": 2022,
+      "credit": "Dan Erickson",
+      "genres": [
+        "thriller television series",
+        "psychological thriller",
+        "drama film",
+        "mystery film",
+        "science fiction film",
+        "black comedy",
+        "utopian and dystopian fiction"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q19798734",
+      "name": "Stranger Things",
+      "kind": "series",
+      "year": 2016,
+      "credit": "Matt Duffer, Ross Duffer",
+      "genres": [
+        "science fiction television series",
+        "horror television series",
+        "drama television series",
+        "fantasy television series",
+        "youth series",
+        "coming-of-age television program"
+      ],
+      "subjects": [
+        "parallel universe fiction",
+        "psychic power",
+        "monster",
+        "1980s",
+        "superpower"
+      ]
+    },
+    {
+      "id": "Q23831",
+      "name": "The Office",
+      "kind": "series",
+      "year": 2005,
+      "credit": "",
+      "genres": [
+        "sitcom",
+        "mockumentary"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q48741246",
+      "name": "Chernobyl",
+      "kind": "series",
+      "year": 2019,
+      "credit": "Craig Mazin",
+      "genres": [
+        "historical drama"
+      ],
+      "subjects": [
+        "Chernobyl disaster"
+      ]
+    },
+    {
+      "id": "Q85808226",
+      "name": "The Queen's Gambit",
+      "kind": "series",
+      "year": 2020,
+      "credit": "Scott Frank, Allan Scott",
+      "genres": [
+        "drama television series",
+        "coming-of-age television program",
+        "sport film"
+      ],
+      "subjects": [
+        "chess",
+        "substance abuse",
+        "alcohol abuse"
+      ]
+    },
+    {
+      "id": "Q30599007",
+      "name": "Succession",
+      "kind": "series",
+      "year": 2018,
+      "credit": "Jesse Armstrong",
+      "genres": [
+        "comedy drama"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q28443710",
+      "name": "Dark",
+      "kind": "series",
+      "year": 2017,
+      "credit": "Baran bo Odar, Jantje Friese",
+      "genres": [
+        "science fiction television series",
+        "drama television series",
+        "thriller television series",
+        "LGBT-related television series"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q558112",
+      "name": "Black Mirror",
+      "kind": "series",
+      "year": 2011,
+      "credit": "Charlie Brooker",
+      "genres": [
+        "science fiction television series",
+        "drama television series",
+        "anthology series",
+        "dystopian television series",
+        "satirical television series",
+        "thriller television series"
+      ],
+      "subjects": [
+        "technology"
+      ]
+    },
+    {
+      "id": "Q550555",
+      "name": "Gravity Falls",
+      "kind": "series",
+      "year": 2012,
+      "credit": "Alex Hirsch",
+      "genres": [
+        "fantasy television series",
+        "comedy television series",
+        "adventure television series",
+        "children's television series"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q192837",
+      "name": "Sherlock",
+      "kind": "series",
+      "year": 2010,
+      "credit": "Steven Moffat, Mark Gatiss",
+      "genres": [
+        "crime television series",
+        "detective television series",
+        "drama television series"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q18389644",
+      "name": "The Expanse",
+      "kind": "series",
+      "year": 2015,
+      "credit": "Mark Fergus, Hawk Ostby",
+      "genres": [
+        "space opera",
+        "drama television series",
+        "science fiction television series"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "Q54958409",
+      "name": "For All Mankind",
+      "kind": "series",
+      "year": 2019,
+      "credit": "Ronald D. Moore",
+      "genres": [
+        "science fiction television series",
+        "alternate history television series",
+        "drama television series"
+      ],
+      "subjects": [
+        "space race",
+        "Apollo program"
+      ]
+    },
+    {
+      "id": "Q104007235",
+      "name": "Only Murders in the Building",
+      "kind": "series",
+      "year": 2021,
+      "credit": "John Robert Hoffman, Steve Martin",
+      "genres": [
+        "mystery television series",
+        "comedy television series"
+      ],
+      "subjects": []
+    }
+  ]
+}
