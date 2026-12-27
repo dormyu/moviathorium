@@ -17,7 +17,11 @@ import { explain, rank } from "./ranker";
 import { useModel } from "./use-model";
 import { Comparison, Share, useFragment } from "./share";
 import { credits, Stars, TitleEditor, TitleRow } from "./titles";
+import "@fontsource-variable/dm-sans";
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
 import "./style.css";
+import { Lab, ModelPreview } from "./lab";
 
 type View = "welcome" | "discover" | "diary" | "recommendations" | "quiz";
 
@@ -244,6 +248,7 @@ function App({ store }: { store: DiaryStore }) {
     ["diary", "My diary"],
     ["recommendations", "For you"],
   ];
+  if (fragment === "#lab") return <Lab />;
   return (
     <>
       <input
@@ -293,26 +298,20 @@ function App({ store }: { store: DiaryStore }) {
         <Comparison entries={state.entries} snapshot={fragment.slice(3)} />
       )}
       {view === "welcome" ? (
-        <section class="welcome">
-          <h1>Your film diary</h1>
-          <p class="intro">
-            Keep your films and series on this device. Take your diary with you as a JSON file.
-          </p>
-          <div class="start-options">
-            <button onClick={chooseFile}>
-              <strong>Import diary</strong>
-              <small>Restore a saved JSON file</small>
-            </button>
-            <button onClick={() => navigate("quiz")}>
-              <strong>Start quick quiz</strong>
-              <small>Rate ten familiar films</small>
-            </button>
-            <button onClick={() => navigate("discover")}>
-              <strong>Browse catalog</strong>
-              <small>Find films and series yourself</small>
-            </button>
-          </div>
-        </section>
+        <>
+          <section class="welcome">
+            <h1>Find your next<br /><em>favorite film.</em></h1>
+            <p>Keep a private film diary and get recommendations based on your ratings.</p>
+            <div class="start-options">
+              <button class="begin" onClick={() => navigate("quiz")}>
+                Start quick quiz <span aria-hidden="true">→</span>
+              </button>
+              <button onClick={() => navigate("discover")}>Browse catalog</button>
+            </div>
+            <button class="restore" onClick={chooseFile}>Import diary from JSON</button>
+          </section>
+          <ModelPreview />
+        </>
       ) : (
         <>
           <div class="toolbar">

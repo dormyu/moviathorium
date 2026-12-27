@@ -1,5 +1,24 @@
 import { expect, test } from "@playwright/test";
 
+test("re-ranks the example without saving it and switches benchmark cohorts", async ({ page }) => {
+  await page.goto("./");
+  await page.getByRole("link", { name: "Model lab" }).click();
+  await expect(page).toHaveURL(/#lab$/);
+  const first = page.locator(".ranking").first();
+  await expect(first).toContainText("Interstellar");
+  await page.getByRole("radiogroup", { name: "The Martian" }).getByLabel("1 out of 5").check();
+  await expect(first).not.toContainText("Interstellar");
+  await page.getByRole("button", { name: "Reset" }).click();
+  await expect(first).toContainText("Interstellar");
+  await page.locator(".ranking").nth(1).click();
+  await expect(page.locator(".breakdown")).toContainText("Arrival");
+  await page.getByRole("button", { name: "Quiz simulation" }).click();
+  await expect(page.getByText(/6,762 viewers new to this film pool/)).toBeVisible();
+  await page.getByRole("link", { name: /Back to the diary/ }).click();
+  await page.reload();
+  await expect(page.getByRole("button", { name: /Start quick quiz/ })).toBeVisible();
+});
+
 test("shares a theme snapshot and compares it against a different diary", async ({ page, browser }) => {
   await page.goto("./");
   await page.getByRole("button", { name: /Browse catalog/ }).click();

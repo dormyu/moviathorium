@@ -18,6 +18,8 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.0",
+    "@fontsource/instrument-serif": "6.0.0",
     "idb": "8.0.4",
     "preact": "11.2.0",
     "qrcode-generator": "2.0.4"
