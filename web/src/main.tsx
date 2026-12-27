@@ -15,6 +15,7 @@ import { DiaryStore } from "./storage";
 import { recommendations, tasteProfile } from "./taste";
 import { explain, rank } from "./ranker";
 import { useModel } from "./use-model";
+import { Comparison, Share, useFragment } from "./share";
 import { credits, Stars, TitleEditor, TitleRow } from "./titles";
 import "./style.css";
 
@@ -167,6 +168,7 @@ function ForYou({
 }
 
 function App({ store }: { store: DiaryStore }) {
+  const fragment = useFragment();
   const [state, setState] = useState({ entries: store.entries, onDevice: store.onDevice });
   const [view, setView] = useState<View>(store.entries.length ? "diary" : "welcome");
   const [selected, setSelected] = useState<Title | null>(null);
@@ -287,6 +289,9 @@ function App({ store }: { store: DiaryStore }) {
           </div>
         </section>
       )}
+      {fragment.startsWith("#p=") && (
+        <Comparison entries={state.entries} snapshot={fragment.slice(3)} />
+      )}
       {view === "welcome" ? (
         <section class="welcome">
           <h1>Your film diary</h1>
@@ -323,6 +328,7 @@ function App({ store }: { store: DiaryStore }) {
               ))}
             </nav>
             <div class="actions">
+              {state.entries.some((entry) => entry.rating !== null) && <Share entries={state.entries} />}
               <button onClick={chooseFile}>Import JSON</button>
               <button
                 onClick={async () => {
