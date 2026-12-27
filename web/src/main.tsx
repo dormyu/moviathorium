@@ -1,6 +1,6 @@
 import { render } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import rawCatalog from "./catalog.json";
+import { titles as library, quizFilms } from "./library";
 import { CatalogView } from "./catalog-view";
 import {
   downloadBackup,
@@ -16,8 +16,6 @@ import { recommendations, tasteProfile } from "./taste";
 import { credits, Stars, TitleEditor, TitleRow } from "./titles";
 import "./style.css";
 
-const catalog = rawCatalog as { quiz: string[]; titles: Title[] };
-const quizFilms = catalog.quiz.map((id) => catalog.titles.find((t) => t.id === id)!);
 type View = "welcome" | "discover" | "diary" | "recommendations" | "quiz";
 
 function Quiz({
@@ -171,7 +169,7 @@ function App({ store }: { store: DiaryStore }) {
   const titles = useMemo(
     () => [
       ...new Map(
-        [...catalog.titles, ...discovered, ...state.entries].map((t) => [t.id, t]),
+        [...library, ...discovered, ...state.entries].map((t) => [t.id, t]),
       ).values(),
     ],
     [discovered, state.entries],
