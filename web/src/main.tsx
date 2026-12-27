@@ -13,6 +13,8 @@ import {
 } from "./diary";
 import { DiaryStore } from "./storage";
 import { recommendations, tasteProfile } from "./taste";
+import { explain, rank } from "./ranker";
+import { useModel } from "./use-model";
 import { credits, Stars, TitleEditor, TitleRow } from "./titles";
 import "./style.css";
 
@@ -85,7 +87,19 @@ function ForYou({
 }) {
   const rated = entries.filter((entry) => entry.rating !== null);
   const profile = tasteProfile(rated);
-  const picks = recommendations(rated, candidates).slice(0, 10);
+  const { model, retry } = useModel();
+  if (model === undefined && rated.length > 0) {
+    return <section><h1>For you</h1><p role="status">Ranking titles…</p></section>;
+  }
+  const picks = model
+    ? rank(rated, candidates, model).slice(0, 10).map((pick) => ({
+        title: pick.title,
+        detail: explain(pick),
+      }))
+    : recommendations(rated, candidates).slice(0, 10).map(({ title, reasons }) => ({
+        title,
+        detail: `Matches ${reasons.join(" and ")}`,
+      }));
   return (
     <section>
       <h1>For you</h1>
@@ -94,14 +108,20 @@ function ForYou({
           ? `Based on ${rated.length} star rating${rated.length === 1 ? "" : "s"}.`
           : "Rate a film or series to start your recommendations."}
       </p>
+      {model === null && (
+        <p role="status" class="notice">
+          Showing theme matches while the model is unavailable.{" "}
+          <button class="text-button" onClick={retry}>Retry</button>
+        </p>
+      )}
       {picks.length ? (
         <ul class="title-list">
-          {picks.map(({ title, reasons }) => (
+          {picks.map(({ title, detail }) => (
             <TitleRow
               key={title.id}
               title={title}
               entry={entries.find((e) => e.id === title.id)}
-              detail={`${title.kind === "movie" ? "Film" : "Series"} · Matches ${reasons.join(" and ")}`}
+              detail={`${title.kind === "movie" ? "Film" : "Series"} · ${detail}`}
               open={() => open(title)}
             />
           ))}
