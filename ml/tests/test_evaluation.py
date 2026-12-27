@@ -3,7 +3,7 @@ import polars as pl
 import pytest
 
 from dataset import TEST_START, VALIDATION_START
-from evaluation import Cohort, metrics, paired_interval, periods, summarize
+from evaluation import Cohort, metrics, paired_interval, periods, quiz_cohort, summarize
 
 
 def test_cutoffs_are_exclusive_and_unseen_users_do_not_enter_the_cohort():
@@ -40,3 +40,11 @@ def test_rank_metrics_exclude_history_and_count_missing_slots_as_misses():
     assert result["ndcg"][0] == pytest.approx(1 / (1 + np.log2(3)))
     assert summarize(result, 4)["coverage"] == 0.5
     assert paired_interval(result, result) == {"mean": 0.0, "low": 0.0, "high": 0.0}
+
+
+def test_quiz_hides_non_quiz_ratings_and_excludes_training_viewers():
+    history = np.array([[5, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]])
+    future = np.array([[0, 4, 5], [5, 2, 4], [4, 5, 3], [0, 0, 4]])
+    cold = quiz_cohort(history, future, np.eye(3), np.array([True, True, False]))
+    assert cold.history.tolist() == [[5, 2, 0]]
+    assert cold.truth.tolist() == [[False, False, True]]

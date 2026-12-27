@@ -76,6 +76,14 @@ def paired_interval(a, b):
     }
 
 
+def quiz_cohort(history, test, features, quiz):
+    """Simulate onboarding by revealing only quiz answers from new-to-pool viewers."""
+    newcomers = test[~history.any(axis=1)]
+    answers = np.where(quiz, newcomers, 0)
+    held_out = np.where(quiz, 0, newcomers)
+    return Cohort(answers, held_out, features)
+
+
 class Cohort:
     def __init__(self, past, future, features):
         positives = future >= 4

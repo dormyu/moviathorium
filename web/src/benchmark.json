@@ -1,0 +1,287 @@
+{
+  "dataset": "MovieLens 32M",
+  "k": 10,
+  "items": 384,
+  "fitRatings": 11066503,
+  "fitViewers": 192671,
+  "fitLikes": 7015256,
+  "validation": {
+    "users": 5193,
+    "futureLikes": 49518,
+    "medianHistory": 97.0,
+    "trials": [
+      {
+        "lambda": 100,
+        "themeWeight": 0,
+        "ndcg": 0.265271,
+        "recall": 0.257456,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 100,
+        "themeWeight": 0.005,
+        "ndcg": 0.265282,
+        "recall": 0.257536,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 100,
+        "themeWeight": 0.02,
+        "ndcg": 0.265164,
+        "recall": 0.25726,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 100,
+        "themeWeight": 0.08,
+        "ndcg": 0.264665,
+        "recall": 0.256638,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 100,
+        "themeWeight": 0.2,
+        "ndcg": 0.26193,
+        "recall": 0.254112,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 1000,
+        "themeWeight": 0,
+        "ndcg": 0.265146,
+        "recall": 0.256612,
+        "coverage": 0.997396,
+        "served": 0.998074
+      },
+      {
+        "lambda": 1000,
+        "themeWeight": 0.005,
+        "ndcg": 0.265351,
+        "recall": 0.256664,
+        "coverage": 0.997396,
+        "served": 0.998074
+      },
+      {
+        "lambda": 1000,
+        "themeWeight": 0.02,
+        "ndcg": 0.265589,
+        "recall": 0.257465,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 1000,
+        "themeWeight": 0.08,
+        "ndcg": 0.264908,
+        "recall": 0.257571,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 1000,
+        "themeWeight": 0.2,
+        "ndcg": 0.262143,
+        "recall": 0.253395,
+        "coverage": 1.0,
+        "served": 0.998074
+      },
+      {
+        "lambda": 10000,
+        "themeWeight": 0,
+        "ndcg": 0.258045,
+        "recall": 0.2503,
+        "coverage": 0.979167,
+        "served": 0.998074
+      },
+      {
+        "lambda": 10000,
+        "themeWeight": 0.005,
+        "ndcg": 0.258249,
+        "recall": 0.250599,
+        "coverage": 0.981771,
+        "served": 0.998074
+      },
+      {
+        "lambda": 10000,
+        "themeWeight": 0.02,
+        "ndcg": 0.258042,
+        "recall": 0.249985,
+        "coverage": 0.989583,
+        "served": 0.998074
+      },
+      {
+        "lambda": 10000,
+        "themeWeight": 0.08,
+        "ndcg": 0.256909,
+        "recall": 0.24791,
+        "coverage": 0.986979,
+        "served": 0.998074
+      },
+      {
+        "lambda": 10000,
+        "themeWeight": 0.2,
+        "ndcg": 0.253751,
+        "recall": 0.244159,
+        "coverage": 0.997396,
+        "served": 0.998074
+      }
+    ]
+  },
+  "ease": {
+    "lambda": 100
+  },
+  "hybrid": {
+    "lambda": 1000,
+    "themeWeight": 0.02
+  },
+  "bootstrap": {
+    "seed": 42,
+    "draws": 2000
+  },
+  "test": {
+    "users": 4876,
+    "futureLikes": 38139,
+    "medianHistory": 95.0,
+    "models": {
+      "popularity": {
+        "ndcg": 0.136506,
+        "recall": 0.133147,
+        "coverage": 0.585938,
+        "served": 1.0
+      },
+      "themes": {
+        "ndcg": 0.04978,
+        "recall": 0.059363,
+        "coverage": 0.96875,
+        "served": 0.990361
+      },
+      "ease": {
+        "ndcg": 0.266618,
+        "recall": 0.278518,
+        "coverage": 1.0,
+        "served": 0.998359
+      },
+      "hybrid": {
+        "ndcg": 0.26707,
+        "recall": 0.280374,
+        "coverage": 1.0,
+        "served": 0.998359
+      }
+    },
+    "slices": {
+      "1-5": {
+        "users": 99,
+        "models": {
+          "popularity": {
+            "ndcg": 0.204499,
+            "recall": 0.090494,
+            "coverage": 0.036458,
+            "served": 1.0
+          },
+          "themes": {
+            "ndcg": 0.053353,
+            "recall": 0.016518,
+            "coverage": 0.427083,
+            "served": 0.939394
+          },
+          "ease": {
+            "ndcg": 0.237028,
+            "recall": 0.136508,
+            "coverage": 0.666667,
+            "served": 0.939394
+          },
+          "hybrid": {
+            "ndcg": 0.231809,
+            "recall": 0.133311,
+            "coverage": 0.669271,
+            "served": 0.939394
+          }
+        }
+      },
+      "6+": {
+        "users": 4777,
+        "models": {
+          "popularity": {
+            "ndcg": 0.135097,
+            "recall": 0.134031,
+            "coverage": 0.585938,
+            "served": 1.0
+          },
+          "themes": {
+            "ndcg": 0.049706,
+            "recall": 0.060251,
+            "coverage": 0.966146,
+            "served": 0.991417
+          },
+          "ease": {
+            "ndcg": 0.267231,
+            "recall": 0.281461,
+            "coverage": 1.0,
+            "served": 0.999581
+          },
+          "hybrid": {
+            "ndcg": 0.267801,
+            "recall": 0.283421,
+            "coverage": 1.0,
+            "served": 0.999581
+          }
+        }
+      }
+    },
+    "hybridMinusPopularity": {
+      "mean": 0.130564,
+      "low": 0.123855,
+      "high": 0.137541
+    },
+    "hybridMinusEase": {
+      "mean": 0.000452,
+      "low": -0.000818,
+      "high": 0.001762
+    },
+    "floatHybridNdcg": 0.267093
+  },
+  "quiz": {
+    "includedFilms": 9,
+    "users": 6762,
+    "futureLikes": 245115,
+    "medianHistory": 3.0,
+    "models": {
+      "popularity": {
+        "ndcg": 0.345557,
+        "recall": 0.10255,
+        "coverage": 0.03125,
+        "served": 1.0
+      },
+      "themes": {
+        "ndcg": 0.076496,
+        "recall": 0.018451,
+        "coverage": 0.674479,
+        "served": 0.928128
+      },
+      "ease": {
+        "ndcg": 0.40015,
+        "recall": 0.122306,
+        "coverage": 0.205729,
+        "served": 0.928571
+      },
+      "hybrid": {
+        "ndcg": 0.402383,
+        "recall": 0.123548,
+        "coverage": 0.278646,
+        "served": 0.928571
+      }
+    },
+    "hybridMinusPopularity": {
+      "mean": 0.056826,
+      "low": 0.050979,
+      "high": 0.062672
+    }
+  },
+  "modelBytes": 523092,
+  "sha256": "f527394c604d1bbc347193dca7f4a44f0a0b191ca679ed617476edc9dcf628ec"
+}
