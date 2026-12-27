@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [dev, main]
   workflow_dispatch:
+    inputs:
+      reproduce:
+        description: Refit from MovieLens 32M and verify the checked-in artifacts
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -55,30 +60,46 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh api "repos/$GITHUB_REPOSITORY" --jq '.has_pages | "enabled=" + tostring' >> "$GITHUB_OUTPUT"
 
-  api:
-    name: API
+  python:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: API, directory: api }
+          - { name: ML, directory: ml }
     runs-on: ubuntu-latest
     timeout-minutes: 10
     defaults:
       run:
-        working-directory: api
+        working-directory: ${{ matrix.directory }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.12.13"
           python-version: "3.12"
-          working-directory: api
+          working-directory: ${{ matrix.directory }}
           enable-cache: true
           cache-dependency-glob: uv.lock
       - run: uv sync --locked
       - run: uv run --no-sync ruff check .
       - run: uv run --no-sync ruff format --check .
       - run: uv run --no-sync python -m pytest -q
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        if: matrix.directory == 'ml' && inputs.reproduce
+        with:
+          node-version: 24
+      - name: Reproduce coefficients and evaluation from the verified snapshot
+        if: matrix.directory == 'ml' && inputs.reproduce
+        run: |
+          node download.mjs "$RUNNER_TEMP/ml-32m.zip"
+          uv run --no-sync python train.py "$RUNNER_TEMP/ml-32m.zip"
+          git diff --exit-code --stat -- ../web/src/model.json ../web/src/benchmark.json ../web/tests/reference.json
 
   deploy:
     name: Deploy Pages
-    needs: [web, api]
+    needs: [web, python]
     if: github.ref == 'refs/heads/main' && needs.web.outputs.pages_enabled == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10

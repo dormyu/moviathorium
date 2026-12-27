@@ -1,0 +1,6114 @@
+[
+  {
+    "id": "Q172241",
+    "name": "The Shawshank Redemption",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Frank Darabont",
+    "genres": [
+      "buddy film",
+      "crime film",
+      "drama film",
+      "prison film"
+    ],
+    "subjects": [
+      "abuse of power",
+      "corruption",
+      "friendship",
+      "hope",
+      "imprisonment",
+      "incarceration in the United States",
+      "male bonding",
+      "miscarriage of justice"
+    ]
+  },
+  {
+    "id": "Q104123",
+    "name": "Pulp Fiction",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "action film",
+      "action thriller",
+      "black comedy film",
+      "comedy drama",
+      "comedy film",
+      "crime comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "independent film",
+      "neo-noir",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q17738",
+    "name": "Star Wars: Episode IV – A New Hope",
+    "kind": "movie",
+    "year": 1977,
+    "credit": "George Lucas",
+    "genres": [
+      "action film",
+      "adventure film",
+      "coming-of-age film",
+      "science fiction film",
+      "space opera"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q483941",
+    "name": "Schindler's List",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "anti-war film",
+      "biographical film",
+      "drama film",
+      "epic film",
+      "historical drama film",
+      "historical film",
+      "psychological drama film",
+      "war drama",
+      "war film"
+    ],
+    "subjects": [
+      "Oskar Schindler",
+      "The Holocaust",
+      "World War II",
+      "forced labor",
+      "rescue of Jews during the Holocaust"
+    ]
+  },
+  {
+    "id": "Q190050",
+    "name": "Fight Club",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "David Fincher",
+    "genres": [
+      "drama film",
+      "flashback film",
+      "psychological thriller",
+      "thriller film"
+    ],
+    "subjects": [
+      "alter ego"
+    ]
+  },
+  {
+    "id": "Q132351",
+    "name": "The Usual Suspects",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Bryan Singer",
+    "genres": [
+      "action film",
+      "crime drama film",
+      "crime thriller film",
+      "detective film",
+      "drama film",
+      "flashback film",
+      "gangster film",
+      "heist film",
+      "mystery film",
+      "neo-noir",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "criminal investigation",
+      "criminality",
+      "deception",
+      "urban legend"
+    ]
+  },
+  {
+    "id": "Q181795",
+    "name": "Star Wars: Episode V – The Empire Strikes Back",
+    "kind": "movie",
+    "year": 1980,
+    "credit": "Irvin Kershner",
+    "genres": [
+      "action film",
+      "adventure film",
+      "epic film",
+      "fantasy film",
+      "science fiction film",
+      "space opera"
+    ],
+    "subjects": [
+      "flying saucer"
+    ]
+  },
+  {
+    "id": "Q162729",
+    "name": "Braveheart",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Mel Gibson",
+    "genres": [
+      "action film",
+      "biographical film",
+      "drama film",
+      "medieval film",
+      "war film"
+    ],
+    "subjects": [
+      "First War of Scottish Independence",
+      "William Wallace"
+    ]
+  },
+  {
+    "id": "Q25139",
+    "name": "American Beauty",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Sam Mendes",
+    "genres": [
+      "LGBTQ-related film",
+      "black comedy film",
+      "comedy drama",
+      "drama film",
+      "flashback film"
+    ],
+    "subjects": [
+      "culture of the United States",
+      "dysfunctional family",
+      "midlife crisis",
+      "social convention",
+      "social role",
+      "virginity"
+    ]
+  },
+  {
+    "id": "Q170564",
+    "name": "Terminator 2: Judgment Day",
+    "kind": "movie",
+    "year": 1991,
+    "credit": "James Cameron",
+    "genres": [
+      "action film",
+      "adventure film",
+      "black comedy film",
+      "chase film",
+      "comedy film",
+      "cyberpunk",
+      "drama film",
+      "dystopian film",
+      "girls with guns",
+      "post-apocalyptic film",
+      "science fiction action film",
+      "science fiction film",
+      "suspense film",
+      "techno-thriller",
+      "thriller film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "AI takeover",
+      "android",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q181803",
+    "name": "Star Wars: Episode VI – Return of the Jedi",
+    "kind": "movie",
+    "year": 1983,
+    "credit": "Richard Marquand",
+    "genres": [
+      "action film",
+      "adventure film",
+      "fantasy film",
+      "science fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q190908",
+    "name": "Seven",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "David Fincher",
+    "genres": [
+      "action film",
+      "buddy cop film",
+      "chase film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "detective film",
+      "drama film",
+      "horror film",
+      "independent film",
+      "mystery film",
+      "neo-noir",
+      "police procedural film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "mortal sin",
+      "serial killer",
+      "seven deadly sins"
+    ]
+  },
+  {
+    "id": "Q131074",
+    "name": "The Lord of the Rings: The Return of the King",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Peter Jackson",
+    "genres": [
+      "adventure film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q164963",
+    "name": "The Lord of the Rings: The Two Towers",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Peter Jackson",
+    "genres": [
+      "action film",
+      "adventure film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q222720",
+    "name": "Fargo",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Ethan Coen, Joel Coen",
+    "genres": [
+      "action film",
+      "black comedy film",
+      "comedy drama",
+      "comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "film noir",
+      "mystery film",
+      "neo-noir",
+      "police procedural film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q156309",
+    "name": "The Fugitive",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Andrew Davis",
+    "genres": [
+      "action film",
+      "crime film",
+      "detective film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Chicago Police Department"
+    ]
+  },
+  {
+    "id": "Q165817",
+    "name": "Saving Private Ryan",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "action film",
+      "drama film",
+      "war film"
+    ],
+    "subjects": [
+      "Invasion of Normandy",
+      "Operation Overlord",
+      "Sole Survivor Policy",
+      "World War II",
+      "altruistic suicide",
+      "comradeship",
+      "rescue operation"
+    ]
+  },
+  {
+    "id": "Q190525",
+    "name": "Memento",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Christopher Nolan",
+    "genres": [
+      "crime film",
+      "drama film",
+      "film based on a literary work",
+      "film noir",
+      "flashback film",
+      "horror film",
+      "mystery film",
+      "neo-noir",
+      "thriller film"
+    ],
+    "subjects": [
+      "amnesia"
+    ]
+  },
+  {
+    "id": "Q175038",
+    "name": "12 Monkeys",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Terry Gilliam",
+    "genres": [
+      "dystopian film",
+      "neo-noir",
+      "post-apocalyptic film"
+    ],
+    "subjects": [
+      "biotechnology risk",
+      "epidemic",
+      "mental health",
+      "oppression",
+      "psychiatry",
+      "science",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q128518",
+    "name": "Gladiator",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Ridley Scott",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "epic film",
+      "historical drama film",
+      "historical film",
+      "melodrama",
+      "sword-and-sandal film"
+    ],
+    "subjects": [
+      "Commodus",
+      "Marcomannic Wars",
+      "Marcus Aurelius",
+      "downward social mobility",
+      "gladiator",
+      "oppression",
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q25043",
+    "name": "Monty Python and the Holy Grail",
+    "kind": "movie",
+    "year": 1975,
+    "credit": "Terry Gilliam, Terry Jones",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "fantasy film",
+      "knight film",
+      "parody film",
+      "period drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q171669",
+    "name": "One Flew Over the Cuckoo's Nest",
+    "kind": "movie",
+    "year": 1975,
+    "credit": "Miloš Forman",
+    "genres": [
+      "comedy film",
+      "medical drama",
+      "prison film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q193835",
+    "name": "Good Will Hunting",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Gus Van Sant",
+    "genres": [
+      "coming-of-age film",
+      "drama film",
+      "romance film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q184768",
+    "name": "The Godfather Part II",
+    "kind": "movie",
+    "year": 1974,
+    "credit": "Francis Ford Coppola",
+    "genres": [
+      "action film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "epic film",
+      "flashback film",
+      "gangster film",
+      "historical drama film",
+      "historical film",
+      "mystery film",
+      "police procedural film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "immigration to the United States",
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q185658",
+    "name": "Indiana Jones and the Last Crusade",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "action comedy film",
+      "adventure film",
+      "treasure hunt film"
+    ],
+    "subjects": [
+      "Holy Grail"
+    ]
+  },
+  {
+    "id": "Q72962",
+    "name": "Reservoir Dogs",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "action film",
+      "adventure film",
+      "black comedy film",
+      "comedy drama",
+      "crime comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "flashback film",
+      "gangster film",
+      "heist film",
+      "independent film",
+      "mystery film",
+      "neo-noir",
+      "psychological drama film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q42047",
+    "name": "Goodfellas",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "biographical film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "historical drama film",
+      "historical film",
+      "period drama film",
+      "police procedural film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Henry Hill"
+    ]
+  },
+  {
+    "id": "Q484048",
+    "name": "Amélie",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Jean-Pierre Jeunet",
+    "genres": [
+      "comedy film",
+      "drama film",
+      "magic realist film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "falling in love",
+      "fantasy",
+      "human bonding",
+      "imagination",
+      "shyness"
+    ]
+  },
+  {
+    "id": "Q162255",
+    "name": "The Terminator",
+    "kind": "movie",
+    "year": 1984,
+    "credit": "James Cameron",
+    "genres": [
+      "action film",
+      "adventure film",
+      "chase film",
+      "cyberpunk",
+      "drama film",
+      "dystopian film",
+      "fantasy film",
+      "horror film",
+      "independent film",
+      "post-apocalyptic film",
+      "science fiction action film",
+      "science fiction film",
+      "science fiction horror film",
+      "suspense film",
+      "tech-noir film",
+      "techno-thriller",
+      "thriller film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "AI takeover",
+      "Los Angeles Police Department",
+      "android",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q484675",
+    "name": "Léon: The Professional",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Luc Besson",
+    "genres": [
+      "action film",
+      "buddy film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "mystery film"
+    ],
+    "subjects": [
+      "Drug Enforcement Administration",
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q483815",
+    "name": "Shrek",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Andrew Adamson, Vicky Jenson",
+    "genres": [
+      "adventure film",
+      "buddy film",
+      "cinematic fairy tale",
+      "fantasy comedy",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q105598",
+    "name": "Die Hard",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "John McTiernan",
+    "genres": [
+      "Christmas film",
+      "action film",
+      "action thriller",
+      "heist film"
+    ],
+    "subjects": [
+      "Los Angeles Police Department",
+      "armed robbery",
+      "hostage taking",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q215518",
+    "name": "Aladdin",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "John Musker, Ron Clements",
+    "genres": [
+      "cinematic fairy tale",
+      "fantasy comedy",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q208269",
+    "name": "Eternal Sunshine of the Spotless Mind",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Michel Gondry",
+    "genres": [
+      "comedy drama",
+      "fantasy film",
+      "melodrama",
+      "romantic comedy film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "alegria",
+      "amnesia",
+      "coping",
+      "lovesickness",
+      "memory erasure",
+      "recollection",
+      "relationship conflict",
+      "romantic love"
+    ]
+  },
+  {
+    "id": "Q20456",
+    "name": "Dances with Wolves",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Kevin Costner",
+    "genres": [
+      "Western film",
+      "adventure film",
+      "drama film",
+      "war film",
+      "white savior film"
+    ],
+    "subjects": [
+      "Indigenous peoples of the United States in North America",
+      "United States Army"
+    ]
+  },
+  {
+    "id": "Q208572",
+    "name": "American History X",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Tony Kaye",
+    "genres": [
+      "crime film",
+      "drama film",
+      "independent film",
+      "prison film"
+    ],
+    "subjects": [
+      "dysfunctional family",
+      "racism in the United States"
+    ]
+  },
+  {
+    "id": "Q104814",
+    "name": "Aliens",
+    "kind": "movie",
+    "year": 1986,
+    "credit": "James Cameron",
+    "genres": [
+      "action film",
+      "adventure film",
+      "horror film",
+      "monster film",
+      "science fiction action film",
+      "science fiction film",
+      "science fiction horror film",
+      "suspense film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": [
+      "extraterrestrial life"
+    ]
+  },
+  {
+    "id": "Q46717",
+    "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Gore Verbinski",
+    "genres": [
+      "action film",
+      "adventure film",
+      "comedy film",
+      "fantasy film",
+      "pirate film",
+      "swashbuckler film",
+      "treasure hunt film"
+    ],
+    "subjects": [
+      "sea piracy"
+    ]
+  },
+  {
+    "id": "Q165325",
+    "name": "Kill Bill: Volume 1",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "action film",
+      "action thriller",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "girls with guns",
+      "martial arts film",
+      "neo-noir",
+      "samurai cinema",
+      "splatter film",
+      "thriller film",
+      "vigilante film",
+      "wuxia film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q208263",
+    "name": "The Green Mile",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Frank Darabont",
+    "genres": [
+      "drama film",
+      "fantasy film",
+      "flashback film",
+      "magic realist film",
+      "prison film"
+    ],
+    "subjects": [
+      "capital punishment"
+    ]
+  },
+  {
+    "id": "Q187726",
+    "name": "Monsters, Inc.",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "David Silverman, Lee Unkrich, Pete Docter",
+    "genres": [
+      "buddy film",
+      "children's film",
+      "comedy film",
+      "fantasy film",
+      "monster film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q47221",
+    "name": "Taxi Driver",
+    "kind": "movie",
+    "year": 1976,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "action film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "film noir",
+      "neo-noir",
+      "police procedural film",
+      "psychological drama film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film",
+      "vigilante film"
+    ],
+    "subjects": [
+      "major depressive disorder",
+      "prostitution",
+      "taxi"
+    ]
+  },
+  {
+    "id": "Q164103",
+    "name": "A Beautiful Mind",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Ron Howard",
+    "genres": [
+      "biographical film",
+      "drama film"
+    ],
+    "subjects": [
+      "John Forbes Nash",
+      "mathematics",
+      "pattern recognition",
+      "schizophrenia",
+      "university"
+    ]
+  },
+  {
+    "id": "Q186341",
+    "name": "The Shining",
+    "kind": "movie",
+    "year": 1980,
+    "credit": "Stanley Kubrick",
+    "genres": [
+      "drama film",
+      "ghost film",
+      "horror film",
+      "mystery film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "supernatural horror film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "alcoholism",
+      "horror film",
+      "social isolation",
+      "supernatural"
+    ]
+  },
+  {
+    "id": "Q181086",
+    "name": "A Clockwork Orange",
+    "kind": "movie",
+    "year": 1971,
+    "credit": "Stanley Kubrick",
+    "genres": [
+      "action film",
+      "arthouse science fiction film",
+      "black comedy film",
+      "comedy drama",
+      "crime comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "dystopian film",
+      "exploitation film",
+      "mystery film",
+      "prison film",
+      "satirical film",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Ludovico technique",
+      "rehabilitation",
+      "violence"
+    ]
+  },
+  {
+    "id": "Q132689",
+    "name": "Casablanca",
+    "kind": "movie",
+    "year": 1942,
+    "credit": "Michael Curtiz",
+    "genres": [
+      "drama film",
+      "film noir",
+      "flashback film",
+      "romance film",
+      "war film"
+    ],
+    "subjects": [
+      "World War II",
+      "fleeting relationship"
+    ]
+  },
+  {
+    "id": "Q105702",
+    "name": "Dr. Strangelove",
+    "kind": "movie",
+    "year": 1964,
+    "credit": "Stanley Kubrick",
+    "genres": [
+      "black comedy film",
+      "comedy film",
+      "war film"
+    ],
+    "subjects": [
+      "Cold War",
+      "World War III",
+      "aviation",
+      "doomsday device",
+      "mad scientist",
+      "nuclear warfare"
+    ]
+  },
+  {
+    "id": "Q166262",
+    "name": "Batman Begins",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "Christopher Nolan",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "neo-noir",
+      "ninja film",
+      "superhero film"
+    ],
+    "subjects": [
+      "fear",
+      "ninja",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q339876",
+    "name": "L.A. Confidential",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Curtis Hanson",
+    "genres": [
+      "action film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "mystery film",
+      "neo-noir",
+      "police procedural film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Jewish-American organized crime",
+      "Los Angeles Police Department",
+      "police corruption"
+    ]
+  },
+  {
+    "id": "Q109135",
+    "name": "Trainspotting",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Danny Boyle",
+    "genres": [
+      "buddy film",
+      "crime film",
+      "drama film",
+      "independent film",
+      "magic realist film"
+    ],
+    "subjects": [
+      "heroin",
+      "relationship termination",
+      "toxicomania",
+      "youth subculture"
+    ]
+  },
+  {
+    "id": "Q105387",
+    "name": "Independence Day",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Roland Emmerich",
+    "genres": [
+      "action film",
+      "adventure film",
+      "adventure science fiction",
+      "alien invasion",
+      "disaster film",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Roswell incident",
+      "alien invasion",
+      "aviation",
+      "extraterrestrial life"
+    ]
+  },
+  {
+    "id": "Q649165",
+    "name": "Being John Malkovich",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Spike Jonze",
+    "genres": [
+      "comedy drama",
+      "comedy film",
+      "drama film",
+      "fantasy film",
+      "surrealist film"
+    ],
+    "subjects": [
+      "body swap",
+      "identity"
+    ]
+  },
+  {
+    "id": "Q51416",
+    "name": "Men in Black",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Barry Sonnenfeld",
+    "genres": [
+      "action film",
+      "buddy cop film",
+      "buddy film",
+      "comedy film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "extraterrestrial life",
+      "flying saucer",
+      "insect"
+    ]
+  },
+  {
+    "id": "Q103474",
+    "name": "2001: A Space Odyssey",
+    "kind": "movie",
+    "year": 1968,
+    "credit": "Stanley Kubrick",
+    "genres": [
+      "arthouse science fiction film",
+      "epic film",
+      "mystery film",
+      "space adventure film"
+    ],
+    "subjects": [
+      "AI takeover",
+      "artificial intelligence",
+      "human evolution",
+      "space exploration"
+    ]
+  },
+  {
+    "id": "Q106506",
+    "name": "The Fifth Element",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Luc Besson",
+    "genres": [
+      "action film",
+      "adventure film",
+      "comedy film",
+      "dystopian film",
+      "fantasy film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "extraterrestrial life",
+      "global catastrophic risk"
+    ]
+  },
+  {
+    "id": "Q182692",
+    "name": "Apocalypse Now",
+    "kind": "movie",
+    "year": 1979,
+    "credit": "Francis Ford Coppola",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "epic film",
+      "horror film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "satirical film",
+      "thriller film",
+      "war drama",
+      "war film"
+    ],
+    "subjects": [
+      "Vietnam War"
+    ]
+  },
+  {
+    "id": "Q179673",
+    "name": "Beauty and the Beast",
+    "kind": "movie",
+    "year": 1991,
+    "credit": "Gary Trousdale, Kirk Wise",
+    "genres": [
+      "cinematic fairy tale",
+      "comedy drama",
+      "musical film",
+      "romance film",
+      "romantic fantasy"
+    ],
+    "subjects": [
+      "altruism",
+      "beauty",
+      "romantic love"
+    ]
+  },
+  {
+    "id": "Q172975",
+    "name": "The Departed",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "epic film",
+      "gangster film",
+      "mystery film",
+      "neo-noir",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q110397",
+    "name": "True Lies",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "James Cameron",
+    "genres": [
+      "action film",
+      "comedy film",
+      "romantic comedy film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": [
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q337078",
+    "name": "The Big Lebowski",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Ethan Coen, Joel Coen",
+    "genres": [
+      "comedy film",
+      "comedy of error",
+      "crime film",
+      "film noir"
+    ],
+    "subjects": [
+      "slacker"
+    ]
+  },
+  {
+    "id": "Q243439",
+    "name": "Full Metal Jacket",
+    "kind": "movie",
+    "year": 1987,
+    "credit": "Stanley Kubrick",
+    "genres": [
+      "drama film",
+      "war film"
+    ],
+    "subjects": [
+      "Vietnam War"
+    ]
+  },
+  {
+    "id": "Q205447",
+    "name": "Ocean's Eleven",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Steven Soderbergh",
+    "genres": [
+      "action film",
+      "adventure film",
+      "comedy film",
+      "heist film",
+      "mystery film"
+    ],
+    "subjects": [
+      "gambling"
+    ]
+  },
+  {
+    "id": "Q105624",
+    "name": "The Bourne Identity",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Doug Liman",
+    "genres": [
+      "action film",
+      "action thriller",
+      "mystery film",
+      "political thriller film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": [
+      "amnesia"
+    ]
+  },
+  {
+    "id": "Q108006",
+    "name": "Speed",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Jan de Bont",
+    "genres": [
+      "action film",
+      "action thriller",
+      "adventure film",
+      "crime film"
+    ],
+    "subjects": [
+      "Los Angeles Police Department",
+      "blackmail",
+      "hostage taking",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q108745",
+    "name": "Ghostbusters",
+    "kind": "movie",
+    "year": 1984,
+    "credit": "Ivan Reitman",
+    "genres": [
+      "action film",
+      "adventure film",
+      "buddy film",
+      "comedy film",
+      "comedy horror",
+      "fantasy film",
+      "ghost film",
+      "monster film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "ghost hunter"
+    ]
+  },
+  {
+    "id": "Q19355",
+    "name": "Life Is Beautiful",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Roberto Benigni",
+    "genres": [
+      "comedy film",
+      "drama film"
+    ],
+    "subjects": [
+      "Italian Fascism",
+      "The Holocaust",
+      "fantasy",
+      "love",
+      "parent–child relationship"
+    ]
+  },
+  {
+    "id": "Q335160",
+    "name": "Snatch",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Guy Ritchie",
+    "genres": [
+      "boxing film",
+      "crime comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q426828",
+    "name": "Donnie Darko",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Richard Kelly",
+    "genres": [
+      "comedy drama",
+      "comedy film",
+      "comedy horror film",
+      "drama film",
+      "fantasy film",
+      "horror film",
+      "magic realist film",
+      "mystery film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "science fiction film",
+      "science fiction horror film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "adolescence",
+      "agency",
+      "arthouse science fiction film",
+      "destiny",
+      "dream and reality",
+      "free will",
+      "mental health",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q188845",
+    "name": "Rain Man",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Barry Levinson",
+    "genres": [
+      "buddy film",
+      "comedy drama",
+      "drama film"
+    ],
+    "subjects": [
+      "autism",
+      "gambling"
+    ]
+  },
+  {
+    "id": "Q208108",
+    "name": "Catch Me If You Can",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "biographical film",
+      "comedy film",
+      "crime film",
+      "drama film",
+      "heist film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q928019",
+    "name": "Kill Bill: Volume 2",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "action film",
+      "action thriller",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "girls with guns",
+      "martial arts film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q498906",
+    "name": "Ferris Bueller's Day Off",
+    "kind": "movie",
+    "year": 1986,
+    "credit": "John Hughes",
+    "genres": [
+      "comedy film",
+      "coming-of-age film",
+      "teen film"
+    ],
+    "subjects": [
+      "adolescence",
+      "anticonformism",
+      "deception",
+      "friendship",
+      "joie de vivre",
+      "social norm"
+    ]
+  },
+  {
+    "id": "Q273978",
+    "name": "Crouching Tiger, Hidden Dragon",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Ang Lee",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "fantasy film",
+      "martial arts film",
+      "romance film"
+    ],
+    "subjects": [
+      "gender role",
+      "teacher-student relationship"
+    ]
+  },
+  {
+    "id": "Q116852",
+    "name": "Batman",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Tim Burton",
+    "genres": [
+      "action film",
+      "neo-noir",
+      "superhero film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q216720",
+    "name": "The Rock",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Michael Bay",
+    "genres": [
+      "action film",
+      "buddy cop film",
+      "buddy film",
+      "prison film",
+      "thriller film"
+    ],
+    "subjects": [
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q174811",
+    "name": "Up",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Bob Peterson, Pete Docter",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "fantasy film"
+    ],
+    "subjects": [
+      "aviation",
+      "old age"
+    ]
+  },
+  {
+    "id": "Q720724",
+    "name": "Babe",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Chris Noonan",
+    "genres": [
+      "comedy film",
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q106316",
+    "name": "Dead Poets Society",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Peter Weir",
+    "genres": [
+      "coming-of-age film",
+      "drama film",
+      "teen film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q5890",
+    "name": "V for Vendetta",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "James McTeigue",
+    "genres": [
+      "LGBTQ-related film",
+      "action thriller",
+      "dystopian film",
+      "political drama",
+      "political thriller film",
+      "post-apocalyptic film",
+      "science fiction action film",
+      "thriller film",
+      "vigilante film"
+    ],
+    "subjects": [
+      "Gunpowder Plot",
+      "LGBTQ-related film",
+      "dystopia",
+      "revolution",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q187266",
+    "name": "Toy Story 2",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Ash Brannon, John Lasseter, Lee Unkrich",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "fantasy film",
+      "flashback film"
+    ],
+    "subjects": [
+      "kidnapping",
+      "toy"
+    ]
+  },
+  {
+    "id": "Q153723",
+    "name": "Inglourious Basterds",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "action comedy film",
+      "action film",
+      "adventure film",
+      "alternate history film",
+      "black comedy film",
+      "comedy drama",
+      "comedy film",
+      "drama film",
+      "epic film",
+      "historical drama film",
+      "historical film",
+      "parody film",
+      "period drama film",
+      "political satire",
+      "suspense film",
+      "thriller film",
+      "war drama",
+      "war film"
+    ],
+    "subjects": [
+      "German military administration in occupied France during World War II",
+      "The Holocaust",
+      "World War II",
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q34414",
+    "name": "Rear Window",
+    "kind": "movie",
+    "year": 1954,
+    "credit": "Alfred Hitchcock",
+    "genres": [
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "detective film",
+      "drama film",
+      "mystery film",
+      "psychological drama film",
+      "psychological thriller film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q193695",
+    "name": "The Wizard of Oz",
+    "kind": "movie",
+    "year": 1939,
+    "credit": "King Vidor, Victor Fleming",
+    "genres": [
+      "adventure film",
+      "cinematic fairy tale",
+      "drama film",
+      "family film",
+      "fantasy film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q163038",
+    "name": "Psycho",
+    "kind": "movie",
+    "year": 1960,
+    "credit": "Alfred Hitchcock",
+    "genres": [
+      "LGBTQ-related film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "film noir",
+      "horror film",
+      "independent film",
+      "mystery film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "slasher film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "serial killer"
+    ]
+  },
+  {
+    "id": "Q494722",
+    "name": "Stand by Me",
+    "kind": "movie",
+    "year": 1986,
+    "credit": "Rob Reiner",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "coming-of-age film",
+      "drama film",
+      "teen film"
+    ],
+    "subjects": [
+      "death",
+      "dysfunctional family",
+      "friendship",
+      "male bonding",
+      "mourning",
+      "puberty",
+      "self-discovery"
+    ]
+  },
+  {
+    "id": "Q244604",
+    "name": "Minority Report",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "action film",
+      "dystopian film",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "criminal investigation"
+    ]
+  },
+  {
+    "id": "Q192724",
+    "name": "Iron Man",
+    "kind": "movie",
+    "year": 2008,
+    "credit": "Jon Favreau",
+    "genres": [
+      "action film",
+      "adventure film",
+      "science fiction film",
+      "superhero film"
+    ],
+    "subjects": [
+      "ammunition",
+      "business ethics",
+      "business magnate",
+      "computer",
+      "industrialist",
+      "inventor",
+      "technology",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q1044523",
+    "name": "Office Space",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Mike Judge",
+    "genres": [
+      "comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q24953",
+    "name": "Monty Python's Life of Brian",
+    "kind": "movie",
+    "year": 1979,
+    "credit": "Terry Jones",
+    "genres": [
+      "comedy film",
+      "parody film",
+      "religious satire"
+    ],
+    "subjects": [
+      "messianism"
+    ]
+  },
+  {
+    "id": "Q936327",
+    "name": "Willy Wonka & the Chocolate Factory",
+    "kind": "movie",
+    "year": 1971,
+    "credit": "Mel Stuart",
+    "genres": [
+      "children's film",
+      "drama film",
+      "family film",
+      "fantasy film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q220741",
+    "name": "City of God",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Fernando Meirelles, Kátia Lund",
+    "genres": [
+      "coming-of-age film",
+      "crime film",
+      "drama film",
+      "hood film"
+    ],
+    "subjects": [
+      "drug-related crime",
+      "favela",
+      "goal pursuit",
+      "violence"
+    ]
+  },
+  {
+    "id": "Q106182",
+    "name": "X-Men",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Bryan Singer",
+    "genres": [
+      "action film",
+      "action thriller",
+      "fantasy film",
+      "science fiction film",
+      "superhero film"
+    ],
+    "subjects": [
+      "superpower"
+    ]
+  },
+  {
+    "id": "Q487181",
+    "name": "Requiem for a Dream",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Darren Aronofsky",
+    "genres": [
+      "drama film",
+      "horror film",
+      "independent film",
+      "mystery film",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "thriller film",
+      "tragedy"
+    ],
+    "subjects": [
+      "failure",
+      "heroin",
+      "narcomania",
+      "prostitution",
+      "self-destructive behaviour",
+      "substance abuse",
+      "toxicomania"
+    ]
+  },
+  {
+    "id": "Q42198",
+    "name": "Heat",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Michael Mann",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "epic film",
+      "gangster film",
+      "heist film",
+      "mystery film",
+      "neo-noir",
+      "psychological drama film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Los Angeles Police Department"
+    ]
+  },
+  {
+    "id": "Q747877",
+    "name": "Clerks",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Kevin Smith",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q106871",
+    "name": "Die Hard with a Vengeance",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "John McTiernan",
+    "genres": [
+      "action film",
+      "action thriller",
+      "buddy cop film",
+      "buddy film",
+      "heist film"
+    ],
+    "subjects": [
+      "New York City Police Department",
+      "revenge",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q501874",
+    "name": "O Brother, Where Art Thou?",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Ethan Coen, Joel Coen",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "crime comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "musical film",
+      "road movie",
+      "thriller film",
+      "treasure hunt film"
+    ],
+    "subjects": [
+      "Great Depression",
+      "Ku Klux Klan",
+      "errantry",
+      "prison escape",
+      "siren"
+    ]
+  },
+  {
+    "id": "Q1741232",
+    "name": "Mission: Impossible",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Brian De Palma",
+    "genres": [
+      "action film",
+      "heist film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": [
+      "espionage"
+    ]
+  },
+  {
+    "id": "Q1392442",
+    "name": "Clear and Present Danger",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Phillip Noyce",
+    "genres": [
+      "action film",
+      "drama film",
+      "political thriller film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q499152",
+    "name": "The Breakfast Club",
+    "kind": "movie",
+    "year": 1985,
+    "credit": "John Hughes",
+    "genres": [
+      "comedy drama",
+      "coming-of-age film",
+      "drama film",
+      "teen film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q182944",
+    "name": "Shakespeare in Love",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "John Madden",
+    "genres": [
+      "biographical film",
+      "comedy drama",
+      "drama film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "English Renaissance theatre",
+      "William Shakespeare",
+      "artistic creation",
+      "artistic inspiration",
+      "love"
+    ]
+  },
+  {
+    "id": "Q207954",
+    "name": "Pretty Woman",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Garry Marshall",
+    "genres": [
+      "romance film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "prostitution"
+    ]
+  },
+  {
+    "id": "Q901213",
+    "name": "Four Weddings and a Funeral",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Mike Newell",
+    "genres": [
+      "drama film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "falling in love",
+      "mate choice"
+    ]
+  },
+  {
+    "id": "Q571032",
+    "name": "Django Unchained",
+    "kind": "movie",
+    "year": 2012,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "Western film",
+      "action film",
+      "blaxploitation film",
+      "comedy drama",
+      "drama film",
+      "historical drama film",
+      "historical film",
+      "revisionist Western"
+    ],
+    "subjects": [
+      "revenge",
+      "slavery in the United States"
+    ]
+  },
+  {
+    "id": "Q471169",
+    "name": "When Harry Met Sally",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Rob Reiner",
+    "genres": [
+      "Christmas film",
+      "comedy film",
+      "romantic comedy"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q507994",
+    "name": "The Hunt for Red October",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "John McTiernan",
+    "genres": [
+      "action film",
+      "drama film",
+      "political thriller film",
+      "spy film",
+      "submarine film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q221594",
+    "name": "As Good as It Gets",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "James L. Brooks",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy drama",
+      "comedy film",
+      "drama film",
+      "romance film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q102438",
+    "name": "Harry Potter and the Philosopher's Stone",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Chris Columbus",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "fantasy film",
+      "speculative fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q851095",
+    "name": "Lock, Stock and Two Smoking Barrels",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Guy Ritchie",
+    "genres": [
+      "black comedy film",
+      "crime comedy film",
+      "heist film"
+    ],
+    "subjects": [
+      "gambling"
+    ]
+  },
+  {
+    "id": "Q483852",
+    "name": "Mrs. Doubtfire",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Chris Columbus",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy drama",
+      "drama film",
+      "screwball comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q41483",
+    "name": "The Good, the Bad and the Ugly",
+    "kind": "movie",
+    "year": 1966,
+    "credit": "Sergio Leone",
+    "genres": [
+      "Spaghetti Western",
+      "Western film",
+      "action film",
+      "drama film",
+      "epic film",
+      "treasure hunt film",
+      "war film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q24815",
+    "name": "Citizen Kane",
+    "kind": "movie",
+    "year": 1941,
+    "credit": "Orson Welles",
+    "genres": [
+      "biographical film",
+      "drama film",
+      "fiction film",
+      "flashback film",
+      "mystery film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q643263",
+    "name": "Sense and Sensibility",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Ang Lee",
+    "genres": [
+      "comedy film",
+      "drama film",
+      "romance film"
+    ],
+    "subjects": [
+      "gentry",
+      "mate choice",
+      "money",
+      "romantic love",
+      "sibling relationship",
+      "social status"
+    ]
+  },
+  {
+    "id": "Q216006",
+    "name": "Pan's Labyrinth",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Guillermo del Toro",
+    "genres": [
+      "drama film",
+      "fantasy film",
+      "teen film",
+      "war film"
+    ],
+    "subjects": [
+      "Spanish Civil War",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "Q217182",
+    "name": "Edward Scissorhands",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Tim Burton",
+    "genres": [
+      "Christmas film",
+      "cinematic fairy tale",
+      "drama film",
+      "fantasy film",
+      "romance film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q189330",
+    "name": "The Dark Knight Rises",
+    "kind": "movie",
+    "year": 2012,
+    "credit": "Christopher Nolan",
+    "genres": [
+      "action film",
+      "crime thriller film",
+      "drama film",
+      "superhero film",
+      "thriller film"
+    ],
+    "subjects": [
+      "revenge",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q102448",
+    "name": "Harry Potter and the Prisoner of Azkaban",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Alfonso Cuarón",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "fantasy film",
+      "time-travel film",
+      "werewolf film"
+    ],
+    "subjects": [
+      "magic",
+      "time loop",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q107226",
+    "name": "The Bourne Ultimatum",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Paul Greengrass",
+    "genres": [
+      "action film",
+      "action thriller",
+      "mystery film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q2345",
+    "name": "12 Angry Men",
+    "kind": "movie",
+    "year": 1957,
+    "credit": "Sidney Lumet",
+    "genres": [
+      "drama film",
+      "huis-clos film",
+      "trial film"
+    ],
+    "subjects": [
+      "capital punishment",
+      "distinction",
+      "jury trial"
+    ]
+  },
+  {
+    "id": "Q491800",
+    "name": "Gattaca",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Andrew Niccol",
+    "genres": [
+      "arthouse science fiction film",
+      "biopunk",
+      "drama film",
+      "dystopian film",
+      "science fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q192115",
+    "name": "Sin City",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "Frank Miller, Quentin Tarantino, Robert Rodriguez",
+    "genres": [
+      "action film",
+      "adventure film",
+      "anthology film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "film noir",
+      "gangster film",
+      "mystery film",
+      "neo-noir",
+      "thriller film",
+      "vigilante film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q107167",
+    "name": "Sleepless in Seattle",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Nora Ephron",
+    "genres": [
+      "comedy drama",
+      "drama film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q179215",
+    "name": "Indiana Jones and the Temple of Doom",
+    "kind": "movie",
+    "year": 1984,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "action film",
+      "adventure film",
+      "treasure hunt film"
+    ],
+    "subjects": [
+      "slavery"
+    ]
+  },
+  {
+    "id": "Q223139",
+    "name": "North by Northwest",
+    "kind": "movie",
+    "year": 1959,
+    "credit": "Alfred Hitchcock",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "mystery film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": [
+      "espionage",
+      "kidnapping",
+      "mistaken identity"
+    ]
+  },
+  {
+    "id": "Q183081",
+    "name": "No Country for Old Men",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Ethan Coen, Joel Coen",
+    "genres": [
+      "Western film",
+      "action film",
+      "adventure film",
+      "contemporary Western film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "mystery film",
+      "neo-noir",
+      "psychological drama film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q213411",
+    "name": "Cast Away",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Robert Zemeckis",
+    "genres": [
+      "adventure film",
+      "drama film",
+      "robinsonade"
+    ],
+    "subjects": [
+      "loss",
+      "social isolation",
+      "solitude",
+      "survival skill"
+    ]
+  },
+  {
+    "id": "Q217627",
+    "name": "The Graduate",
+    "kind": "movie",
+    "year": 1967,
+    "credit": "Mike Nichols",
+    "genres": [
+      "comedy drama",
+      "coming-of-age film",
+      "drama film",
+      "independent film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "virginity"
+    ]
+  },
+  {
+    "id": "Q484442",
+    "name": "Spider-Man",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Sam Raimi",
+    "genres": [
+      "action film",
+      "coming-of-age film",
+      "drama film",
+      "science fiction film",
+      "superhero film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q468697",
+    "name": "Run Lola Run",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Tom Tykwer",
+    "genres": [
+      "crime film",
+      "drama film",
+      "experimental film",
+      "thriller film"
+    ],
+    "subjects": [
+      "chance",
+      "chaos theory",
+      "death threat",
+      "love",
+      "stress"
+    ]
+  },
+  {
+    "id": "Q587891",
+    "name": "Dead Man Walking",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Tim Robbins",
+    "genres": [
+      "crime film",
+      "drama film",
+      "legal drama",
+      "prison film"
+    ],
+    "subjects": [
+      "capital punishment"
+    ]
+  },
+  {
+    "id": "Q1140085",
+    "name": "Crimson Tide",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Tony Scott",
+    "genres": [
+      "action film",
+      "drama film",
+      "submarine film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": [
+      "submarine warfare",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q644987",
+    "name": "Chinatown",
+    "kind": "movie",
+    "year": 1974,
+    "credit": "Roman Polanski",
+    "genres": [
+      "crime thriller film",
+      "drama film",
+      "film noir",
+      "mystery film",
+      "neo-noir"
+    ],
+    "subjects": [
+      "California Water Wars",
+      "incest"
+    ]
+  },
+  {
+    "id": "Q318910",
+    "name": "Interview with the Vampire",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Neil Jordan",
+    "genres": [
+      "drama film",
+      "fantasy film",
+      "horror film",
+      "romance film",
+      "vampire film"
+    ],
+    "subjects": [
+      "death",
+      "evil",
+      "homicide",
+      "humanitas",
+      "immortality",
+      "internal conflict",
+      "morality",
+      "vampire"
+    ]
+  },
+  {
+    "id": "Q210364",
+    "name": "Shutter Island",
+    "kind": "movie",
+    "year": 2010,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "horror film",
+      "mystery film",
+      "neo-noir",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "truth"
+    ]
+  },
+  {
+    "id": "Q322328",
+    "name": "The Nightmare Before Christmas",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Henry Selick",
+    "genres": [
+      "Christmas film",
+      "comedy film",
+      "dark fantasy",
+      "fantasy film",
+      "monster film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q24871",
+    "name": "Avatar",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "James Cameron",
+    "genres": [
+      "action film",
+      "adventure film",
+      "epic film",
+      "live-action/animated film",
+      "military science fiction",
+      "science fiction film",
+      "white savior film"
+    ],
+    "subjects": [
+      "cloning",
+      "ecology",
+      "extraterrestrial life",
+      "telepresence"
+    ]
+  },
+  {
+    "id": "Q497256",
+    "name": "Airplane!",
+    "kind": "movie",
+    "year": 1980,
+    "credit": "David Zucker, Jerry Zucker, Jim Abrahams",
+    "genres": [
+      "comedy film",
+      "disaster film",
+      "parody film",
+      "romantic comedy film",
+      "slapstick"
+    ],
+    "subjects": [
+      "aviation",
+      "aviation accident"
+    ]
+  },
+  {
+    "id": "Q49003",
+    "name": "Ghost",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Jerry Zucker",
+    "genres": [
+      "drama film",
+      "fantasy film",
+      "ghost film",
+      "romance film"
+    ],
+    "subjects": [
+      "revenge",
+      "spiritism"
+    ]
+  },
+  {
+    "id": "Q156608",
+    "name": "The Bourne Supremacy",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Paul Greengrass",
+    "genres": [
+      "action film",
+      "action thriller",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q151904",
+    "name": "Casino Royale",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Martin Campbell",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crime film",
+      "spy film",
+      "thriller film"
+    ],
+    "subjects": [
+      "gambling",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q109767",
+    "name": "The Blues Brothers",
+    "kind": "movie",
+    "year": 1980,
+    "credit": "John Landis",
+    "genres": [
+      "comedy film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q150804",
+    "name": "The Pianist",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Roman Polanski",
+    "genres": [
+      "biographical film",
+      "drama film",
+      "historical film",
+      "musical film",
+      "war film"
+    ],
+    "subjects": [
+      "The Holocaust",
+      "Władysław Szpilman",
+      "survival"
+    ]
+  },
+  {
+    "id": "Q858724",
+    "name": "Shaun of the Dead",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Edgar Wright",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "horror film",
+      "parody film",
+      "romantic comedy",
+      "zombie comedy",
+      "zombie film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q466186",
+    "name": "A Fish Called Wanda",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Charles Crichton, John Cleese",
+    "genres": [
+      "black comedy film",
+      "crime comedy film",
+      "heist film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q107270",
+    "name": "Lost in Translation",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Sofia Coppola",
+    "genres": [
+      "drama film",
+      "independent film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "existentialism",
+      "fleeting relationship",
+      "friendship",
+      "midlife crisis",
+      "sympathy"
+    ]
+  },
+  {
+    "id": "Q726294",
+    "name": "Almost Famous",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Cameron Crowe",
+    "genres": [
+      "comedy film",
+      "coming-of-age film",
+      "drama film",
+      "musical film",
+      "teen film"
+    ],
+    "subjects": [
+      "virginity"
+    ]
+  },
+  {
+    "id": "Q105801",
+    "name": "Stargate",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Roland Emmerich",
+    "genres": [
+      "action film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "extraterrestrial life"
+    ]
+  },
+  {
+    "id": "Q62665",
+    "name": "The Sting",
+    "kind": "movie",
+    "year": 1973,
+    "credit": "George Roy Hill",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "drama film",
+      "heist film"
+    ],
+    "subjects": [
+      "gambling",
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q177374",
+    "name": "There's Something About Mary",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Bobby Farrelly, Peter Farrelly",
+    "genres": [
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q204057",
+    "name": "Philadelphia",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Jonathan Demme",
+    "genres": [
+      "LGBTQ-related film",
+      "drama film",
+      "trial film"
+    ],
+    "subjects": [
+      "HIV/AIDS",
+      "homophobia"
+    ]
+  },
+  {
+    "id": "Q177922",
+    "name": "To Kill a Mockingbird",
+    "kind": "movie",
+    "year": 1962,
+    "credit": "Robert Mulligan",
+    "genres": [
+      "crime film",
+      "drama film",
+      "trial film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q202548",
+    "name": "Vertigo",
+    "kind": "movie",
+    "year": 1958,
+    "credit": "Alfred Hitchcock",
+    "genres": [
+      "drama film",
+      "melodrama",
+      "mystery film",
+      "psychological drama film",
+      "psychological thriller film",
+      "romance film",
+      "thriller film"
+    ],
+    "subjects": [
+      "acrophobia",
+      "suicide"
+    ]
+  },
+  {
+    "id": "Q723187",
+    "name": "The Game",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "David Fincher",
+    "genres": [
+      "action film",
+      "drama film",
+      "film noir",
+      "mystery film",
+      "neo-noir",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q233464",
+    "name": "Annie Hall",
+    "kind": "movie",
+    "year": 1977,
+    "credit": "Woody Allen",
+    "genres": [
+      "comedy film",
+      "drama film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q125076",
+    "name": "Slumdog Millionaire",
+    "kind": "movie",
+    "year": 2008,
+    "credit": "Danny Boyle, Loveleen Tandan",
+    "genres": [
+      "coming-of-age film",
+      "crime film",
+      "drama film",
+      "romance film"
+    ],
+    "subjects": [
+      "Bildung",
+      "memory",
+      "misery",
+      "organized crime",
+      "poverty",
+      "social class",
+      "street child"
+    ]
+  },
+  {
+    "id": "Q329131",
+    "name": "Jerry Maguire",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Cameron Crowe",
+    "genres": [
+      "American football film",
+      "comedy film",
+      "drama film",
+      "romance film",
+      "sport film"
+    ],
+    "subjects": [
+      "greed",
+      "moral conversion",
+      "morality",
+      "professional sport",
+      "selfishness"
+    ]
+  },
+  {
+    "id": "Q19089",
+    "name": "GoldenEye",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Martin Campbell",
+    "genres": [
+      "action film",
+      "action thriller",
+      "spy film"
+    ],
+    "subjects": [
+      "computing",
+      "organized crime",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q1969617",
+    "name": "The Wrong Trousers",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Nick Park",
+    "genres": [
+      "comedy film",
+      "heist film"
+    ],
+    "subjects": [
+      "penguin"
+    ]
+  },
+  {
+    "id": "Q280918",
+    "name": "Leaving Las Vegas",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Mike Figgis",
+    "genres": [
+      "drama film",
+      "erotic film",
+      "romance film"
+    ],
+    "subjects": [
+      "alcoholism",
+      "prostitution",
+      "suicide"
+    ]
+  },
+  {
+    "id": "Q7810384",
+    "name": "This Is Spinal Tap",
+    "kind": "movie",
+    "year": 1984,
+    "credit": "Rob Reiner",
+    "genres": [
+      "comedy film",
+      "mockumentary",
+      "musical film",
+      "parody film"
+    ],
+    "subjects": [
+      "concert tour",
+      "music industry",
+      "rock music"
+    ]
+  },
+  {
+    "id": "Q931165",
+    "name": "Clueless",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Amy Heckerling",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy film",
+      "coming-of-age film",
+      "romantic comedy film",
+      "teen film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q222018",
+    "name": "Total Recall",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Paul Verhoeven",
+    "genres": [
+      "action film",
+      "adventure film",
+      "cyberpunk",
+      "dystopian film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "Mars",
+      "amnesia",
+      "colonization of Mars",
+      "false memory",
+      "personal identity",
+      "resistance movement",
+      "telepresence"
+    ]
+  },
+  {
+    "id": "Q261923",
+    "name": "Get Shorty",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Barry Sonnenfeld",
+    "genres": [
+      "comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q220910",
+    "name": "Casino",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "biographical film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "epic film",
+      "gangster film",
+      "mystery film",
+      "thriller film"
+    ],
+    "subjects": [
+      "gambling",
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q190643",
+    "name": "Platoon",
+    "kind": "movie",
+    "year": 1986,
+    "credit": "Oliver Stone",
+    "genres": [
+      "action film",
+      "drama film",
+      "war film"
+    ],
+    "subjects": [
+      "Vietnam War",
+      "jungle warfare"
+    ]
+  },
+  {
+    "id": "Q102244",
+    "name": "Harry Potter and the Chamber of Secrets",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Chris Columbus",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q232000",
+    "name": "Butch Cassidy and the Sundance Kid",
+    "kind": "movie",
+    "year": 1969,
+    "credit": "George Roy Hill",
+    "genres": [
+      "Western film",
+      "biographical film",
+      "buddy film",
+      "comedy drama"
+    ],
+    "subjects": [
+      "Butch Cassidy",
+      "Sundance Kid"
+    ]
+  },
+  {
+    "id": "Q219421",
+    "name": "The Mask",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Chuck Russell",
+    "genres": [
+      "comedy film",
+      "fantasy film",
+      "gangster film",
+      "speculative fiction film",
+      "superhero film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q109331",
+    "name": "Back to the Future Part II",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Robert Zemeckis",
+    "genres": [
+      "comedy film",
+      "dystopian film",
+      "science fiction film",
+      "teen film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q201819",
+    "name": "District 9",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Neill Blomkamp",
+    "genres": [
+      "action film",
+      "action thriller",
+      "adventure film",
+      "biopunk",
+      "drama film",
+      "dystopian film",
+      "horror film",
+      "independent film",
+      "mockumentary",
+      "science fiction action film",
+      "science fiction film",
+      "science fiction horror film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "flying saucer"
+    ]
+  },
+  {
+    "id": "Q216153",
+    "name": "A Bug's Life",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Andrew Stanton, John Lasseter",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "comedy film"
+    ],
+    "subjects": [
+      "Anacridium melanorhodon",
+      "Formicidae",
+      "insect"
+    ]
+  },
+  {
+    "id": "Q25057",
+    "name": "Brazil",
+    "kind": "movie",
+    "year": 1985,
+    "credit": "Terry Gilliam",
+    "genres": [
+      "Christmas film",
+      "arthouse science fiction film",
+      "comedy film",
+      "dystopian film",
+      "fantasy film",
+      "neo-noir",
+      "retrofuturism",
+      "science fiction comedy",
+      "science fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q102225",
+    "name": "Harry Potter and the Goblet of Fire",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "Mike Newell",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q221236",
+    "name": "Star Trek: First Contact",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Jonathan Frakes",
+    "genres": [
+      "action film",
+      "adventure film",
+      "science fiction film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "first contact fiction",
+      "impostor syndrome",
+      "psychological trauma",
+      "revenge",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q651923",
+    "name": "Young Frankenstein",
+    "kind": "movie",
+    "year": 1974,
+    "credit": "Mel Brooks",
+    "genres": [
+      "comedy horror",
+      "gothic horror film",
+      "horror film",
+      "parody film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "humanitas",
+      "resurrection",
+      "science"
+    ]
+  },
+  {
+    "id": "Q204191",
+    "name": "It's a Wonderful Life",
+    "kind": "movie",
+    "year": 1946,
+    "credit": "Frank Capra",
+    "genres": [
+      "Christmas film",
+      "comedy film",
+      "drama film",
+      "fantasy film",
+      "flashback film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q5887360",
+    "name": "Guardians of the Galaxy",
+    "kind": "movie",
+    "year": 2014,
+    "credit": "James Gunn",
+    "genres": [
+      "comedy film",
+      "crime film",
+      "science fiction film",
+      "superhero film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q821692",
+    "name": "The Firm",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Sydney Pollack",
+    "genres": [
+      "crime film",
+      "legal thriller",
+      "thriller film",
+      "trial film"
+    ],
+    "subjects": [
+      "Federal Bureau of Investigation"
+    ]
+  },
+  {
+    "id": "Q189540",
+    "name": "Seven Samurai",
+    "kind": "movie",
+    "year": 1954,
+    "credit": "Akira Kurosawa",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "epic film",
+      "historical drama",
+      "samurai cinema"
+    ],
+    "subjects": [
+      "Sengoku period",
+      "alcohol intoxication",
+      "banditry",
+      "deception",
+      "false alarm",
+      "fencing",
+      "hostage",
+      "misunderstanding",
+      "premarital sex",
+      "samurai"
+    ]
+  },
+  {
+    "id": "Q379873",
+    "name": "Who Framed Roger Rabbit",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Robert Zemeckis",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "crossover fiction",
+      "fantasy film",
+      "live-action/animated film",
+      "neo-noir"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q462447",
+    "name": "Lethal Weapon",
+    "kind": "movie",
+    "year": 1987,
+    "credit": "Richard Donner",
+    "genres": [
+      "Christmas film",
+      "action film",
+      "buddy cop film",
+      "buddy film",
+      "crime film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Los Angeles Police Department",
+      "drug trafficking"
+    ]
+  },
+  {
+    "id": "Q858467",
+    "name": "Big",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Penny Marshall",
+    "genres": [
+      "coming-of-age film",
+      "drama film",
+      "fantasy film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "body swap"
+    ]
+  },
+  {
+    "id": "Q108525",
+    "name": "The Untouchables",
+    "kind": "movie",
+    "year": 1987,
+    "credit": "Brian De Palma",
+    "genres": [
+      "action film",
+      "biographical film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "historical drama film",
+      "historical film",
+      "period drama film",
+      "police procedural film",
+      "suspense film",
+      "thriller film",
+      "trial film"
+    ],
+    "subjects": [
+      "Untouchables",
+      "organized crime"
+    ]
+  },
+  {
+    "id": "Q427386",
+    "name": "In the Line of Fire",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Wolfgang Petersen",
+    "genres": [
+      "action film",
+      "crime film",
+      "drama film",
+      "political thriller film",
+      "thriller film"
+    ],
+    "subjects": [
+      "United States Secret Service",
+      "assassination of John F. Kennedy"
+    ]
+  },
+  {
+    "id": "Q340138",
+    "name": "Ace Ventura: Pet Detective",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Tom Shadyac",
+    "genres": [
+      "American football film",
+      "LGBTQ-related film",
+      "action film",
+      "comedy film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q104137",
+    "name": "Unforgiven",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "Clint Eastwood",
+    "genres": [
+      "Western film",
+      "crime film",
+      "drama film"
+    ],
+    "subjects": [
+      "drama"
+    ]
+  },
+  {
+    "id": "Q501703",
+    "name": "Austin Powers: International Man of Mystery",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Jay Roach",
+    "genres": [
+      "crime film",
+      "parody film",
+      "spy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q182218",
+    "name": "The Avengers",
+    "kind": "movie",
+    "year": 2012,
+    "credit": "Joss Whedon",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crossover fiction",
+      "science fiction film",
+      "speculative fiction film",
+      "superhero film"
+    ],
+    "subjects": [
+      "alien invasion"
+    ]
+  },
+  {
+    "id": "Q62730",
+    "name": "Das Boot",
+    "kind": "movie",
+    "year": 1981,
+    "credit": "Wolfgang Petersen",
+    "genres": [
+      "drama film",
+      "historical film",
+      "submarine film",
+      "war film"
+    ],
+    "subjects": [
+      "Battle of the Atlantic",
+      "World War II",
+      "submarine warfare"
+    ]
+  },
+  {
+    "id": "Q1473804",
+    "name": "High Fidelity",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Stephen Frears",
+    "genres": [
+      "comedy drama",
+      "comedy film",
+      "drama film",
+      "musical film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q651722",
+    "name": "Quiz Show",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Robert Redford",
+    "genres": [
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q79503",
+    "name": "Juno",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Jason Reitman",
+    "genres": [
+      "comedy film",
+      "coming-of-age film",
+      "drama film",
+      "romance film",
+      "romantic comedy film",
+      "teen film"
+    ],
+    "subjects": [
+      "pregnancy",
+      "surrogacy"
+    ]
+  },
+  {
+    "id": "Q165713",
+    "name": "Star Wars: Episode I – The Phantom Menace",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "George Lucas",
+    "genres": [
+      "action film",
+      "adventure film",
+      "fantasy film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "cabal",
+      "destiny",
+      "political conflict",
+      "slavery"
+    ]
+  },
+  {
+    "id": "Q564893",
+    "name": "Mr. Holland's Opus",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Stephen Herek",
+    "genres": [
+      "drama film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q142292",
+    "name": "Traffic",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Steven Soderbergh",
+    "genres": [
+      "crime film",
+      "drama film",
+      "political thriller film"
+    ],
+    "subjects": [
+      "drug trafficking"
+    ]
+  },
+  {
+    "id": "Q278997",
+    "name": "Big Fish",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Tim Burton",
+    "genres": [
+      "comedy film",
+      "drama film",
+      "fantasy film",
+      "magic realist film",
+      "werewolf film"
+    ],
+    "subjects": [
+      "Korean War",
+      "tumor"
+    ]
+  },
+  {
+    "id": "Q660894",
+    "name": "What's Eating Gilbert Grape",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Lasse Hallström",
+    "genres": [
+      "comedy film",
+      "coming-of-age film",
+      "drama film"
+    ],
+    "subjects": [
+      "dysfunctional family"
+    ]
+  },
+  {
+    "id": "Q683663",
+    "name": "Twister",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Jan de Bont",
+    "genres": [
+      "action film",
+      "disaster film",
+      "drama film"
+    ],
+    "subjects": [
+      "tornado",
+      "tornado hunting"
+    ]
+  },
+  {
+    "id": "Q1392744",
+    "name": "The Wolf of Wall Street",
+    "kind": "movie",
+    "year": 2013,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "biographical film",
+      "black comedy film",
+      "comedy drama",
+      "comedy film",
+      "crime drama film",
+      "crime film",
+      "drama film",
+      "epic film"
+    ],
+    "subjects": [
+      "Jordan Belfort",
+      "avarice",
+      "egoism",
+      "excess",
+      "financial market"
+    ]
+  },
+  {
+    "id": "Q220713",
+    "name": "American Pie",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Chris Weitz, Paul Weitz",
+    "genres": [
+      "coming-of-age film",
+      "high school film",
+      "romantic comedy film",
+      "sex comedy",
+      "teen film"
+    ],
+    "subjects": [
+      "virginity"
+    ]
+  },
+  {
+    "id": "Q108946",
+    "name": "A Few Good Men",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "Rob Reiner",
+    "genres": [
+      "crime film",
+      "drama film",
+      "thriller film",
+      "trial film"
+    ],
+    "subjects": [
+      "United States Marine Corps",
+      "extrajudicial punishment"
+    ]
+  },
+  {
+    "id": "Q670439",
+    "name": "Raising Arizona",
+    "kind": "movie",
+    "year": 1987,
+    "credit": "Ethan Coen, Joel Coen",
+    "genres": [
+      "action film",
+      "black comedy film",
+      "comedy drama",
+      "comedy film",
+      "crime comedy film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q492093",
+    "name": "While You Were Sleeping",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Jon Turteltaub",
+    "genres": [
+      "Christmas film",
+      "romantic comedy"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q213081",
+    "name": "Star Trek",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "J. J. Abrams",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "revenge",
+      "space warfare",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q656118",
+    "name": "South Park: Bigger, Longer & Uncut",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Trey Parker",
+    "genres": [
+      "animated film with LGBT character(s)",
+      "comedy film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q188652",
+    "name": "Rocky",
+    "kind": "movie",
+    "year": 1976,
+    "credit": "John G. Avildsen",
+    "genres": [
+      "action film",
+      "boxing film",
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q1160005",
+    "name": "The Birdcage",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Mike Nichols",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy film",
+      "musical film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q495513",
+    "name": "Outbreak",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Wolfgang Petersen",
+    "genres": [
+      "disaster film",
+      "drama film",
+      "thriller film"
+    ],
+    "subjects": [
+      "epidemic"
+    ]
+  },
+  {
+    "id": "Q47075",
+    "name": "Scarface",
+    "kind": "movie",
+    "year": 1983,
+    "credit": "Brian De Palma",
+    "genres": [
+      "action film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "epic film",
+      "gangster film",
+      "neo-noir",
+      "police procedural film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Mariel boatlift",
+      "cocaine",
+      "drug lord",
+      "drug trafficking",
+      "grandiose delusions",
+      "organized crime",
+      "rags to riches"
+    ]
+  },
+  {
+    "id": "Q228186",
+    "name": "Lawrence of Arabia",
+    "kind": "movie",
+    "year": 1962,
+    "credit": "David Lean",
+    "genres": [
+      "adventure film",
+      "biographical film",
+      "drama film",
+      "epic film",
+      "flashback film",
+      "war film"
+    ],
+    "subjects": [
+      "Arab Revolt",
+      "Battle of Aqaba",
+      "T. E. Lawrence",
+      "World War I",
+      "assassin",
+      "cultural identity",
+      "desert warfare",
+      "grandiose delusions",
+      "male bonding",
+      "power",
+      "rivalry"
+    ]
+  },
+  {
+    "id": "Q219776",
+    "name": "X2",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Bryan Singer",
+    "genres": [
+      "action film",
+      "fantasy film",
+      "science fiction film",
+      "speculative fiction film",
+      "superhero film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q320384",
+    "name": "Beetlejuice",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Tim Burton",
+    "genres": [
+      "Gothic film",
+      "comedy horror",
+      "dark fantasy",
+      "fantasy film",
+      "ghost film"
+    ],
+    "subjects": [
+      "haunted house"
+    ]
+  },
+  {
+    "id": "Q336517",
+    "name": "The Abyss",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "James Cameron",
+    "genres": [
+      "adventure film",
+      "drama film",
+      "mystery film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "flying saucer"
+    ]
+  },
+  {
+    "id": "Q221090",
+    "name": "Children of Men",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Alfonso Cuarón",
+    "genres": [
+      "adventure film",
+      "drama film",
+      "dystopian film",
+      "post-apocalyptic film",
+      "science fiction film",
+      "speculative fiction film",
+      "tech noir",
+      "thriller film"
+    ],
+    "subjects": [
+      "epidemic",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "Q935105",
+    "name": "The Royal Tenenbaums",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Wes Anderson",
+    "genres": [
+      "comedy drama",
+      "comedy film"
+    ],
+    "subjects": [
+      "dysfunctional family"
+    ]
+  },
+  {
+    "id": "Q748986",
+    "name": "Natural Born Killers",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Oliver Stone",
+    "genres": [
+      "action film",
+      "crime film",
+      "drama film",
+      "melodrama",
+      "mystery film",
+      "prison film",
+      "rape and revenge film",
+      "satire"
+    ],
+    "subjects": [
+      "mass media",
+      "serial killer"
+    ]
+  },
+  {
+    "id": "Q221075",
+    "name": "28 Days Later",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Danny Boyle",
+    "genres": [
+      "action film",
+      "drama film",
+      "dystopian film",
+      "horror film",
+      "independent film",
+      "post-apocalyptic film",
+      "science fiction film",
+      "science fiction horror film",
+      "zombie film"
+    ],
+    "subjects": [
+      "doomsday",
+      "epidemic",
+      "global catastrophic risk",
+      "social disruption"
+    ]
+  },
+  {
+    "id": "Q723679",
+    "name": "Star Trek: Generations",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "David Carson",
+    "genres": [
+      "action film",
+      "adventure film",
+      "crossover fiction",
+      "science fiction film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "pursuit of immortality"
+    ]
+  },
+  {
+    "id": "Q1347393",
+    "name": "Rushmore",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Wes Anderson",
+    "genres": [
+      "comedy drama",
+      "comedy film",
+      "coming-of-age film",
+      "drama film",
+      "teen film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q1127709",
+    "name": "True Romance",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Tony Scott",
+    "genres": [
+      "action film",
+      "crime film",
+      "drama film",
+      "romance film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q462418",
+    "name": "Dumb and Dumber",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Bobby Farrelly, Peter Farrelly",
+    "genres": [
+      "buddy film",
+      "comedy film",
+      "road movie"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q188718",
+    "name": "The Bridge on the River Kwai",
+    "kind": "movie",
+    "year": 1957,
+    "credit": "David Lean",
+    "genres": [
+      "drama film",
+      "war film"
+    ],
+    "subjects": [
+      "Burma Campaign",
+      "Pacific War",
+      "River Kwai bridge",
+      "World War II",
+      "prisoner of war"
+    ]
+  },
+  {
+    "id": "Q429311",
+    "name": "The American President",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Rob Reiner",
+    "genres": [
+      "comedy drama",
+      "drama film",
+      "romantic comedy"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q221462",
+    "name": "The Maltese Falcon",
+    "kind": "movie",
+    "year": 1941,
+    "credit": "John Huston",
+    "genres": [
+      "crime film",
+      "drama film",
+      "film noir",
+      "mystery film",
+      "treasure hunt film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q400097",
+    "name": "A Close Shave",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Nick Park",
+    "genres": [
+      "children's film",
+      "comedy film",
+      "family film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q131390",
+    "name": "300",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Zack Snyder",
+    "genres": [
+      "action film",
+      "classical antiquity film",
+      "drama film",
+      "epic film",
+      "sword-and-sandal film",
+      "war film"
+    ],
+    "subjects": [
+      "Battle of Thermopylae"
+    ]
+  },
+  {
+    "id": "Q60072",
+    "name": "The Sound of Music",
+    "kind": "movie",
+    "year": 1965,
+    "credit": "Robert Wise",
+    "genres": [
+      "biographical film",
+      "drama film",
+      "musical film",
+      "romance film"
+    ],
+    "subjects": [
+      "Alps",
+      "Anschluss",
+      "music"
+    ]
+  },
+  {
+    "id": "Q117315",
+    "name": "The Piano",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Jane Campion",
+    "genres": [
+      "drama film",
+      "romance film"
+    ],
+    "subjects": [
+      "aesthetics of music",
+      "colonialism",
+      "consent",
+      "death drive",
+      "desire",
+      "gender relations",
+      "human sexuality",
+      "longing",
+      "marriage",
+      "objectification",
+      "passion",
+      "selective mutism",
+      "self-expression values",
+      "sexual repression",
+      "spouse abuse",
+      "unrequited love"
+    ]
+  },
+  {
+    "id": "Q465478",
+    "name": "Star Trek II: The Wrath of Khan",
+    "kind": "movie",
+    "year": 1982,
+    "credit": "Nicholas Meyer",
+    "genres": [
+      "action film",
+      "adventure film",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q105031",
+    "name": "Home Alone",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Chris Columbus",
+    "genres": [
+      "Christmas film",
+      "adventure film",
+      "comedy film",
+      "family film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q40187",
+    "name": "Dogma",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Kevin Smith",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q2264347",
+    "name": "Sling Blade",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Billy Bob Thornton",
+    "genres": [
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q539658",
+    "name": "Dave",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Ivan Reitman",
+    "genres": [
+      "comedy drama",
+      "drama film",
+      "romantic comedy"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q187278",
+    "name": "Toy Story 3",
+    "kind": "movie",
+    "year": 2010,
+    "credit": "Lee Unkrich",
+    "genres": [
+      "buddy film",
+      "comedy drama",
+      "comedy film",
+      "flashback film"
+    ],
+    "subjects": [
+      "toy"
+    ]
+  },
+  {
+    "id": "Q200804",
+    "name": "Predator",
+    "kind": "movie",
+    "year": 1987,
+    "credit": "John McTiernan",
+    "genres": [
+      "action film",
+      "adventure film",
+      "horror film",
+      "monster film",
+      "science fiction action film",
+      "science fiction film",
+      "science fiction horror film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q556933",
+    "name": "A Christmas Story",
+    "kind": "movie",
+    "year": 1983,
+    "credit": "Bob Clark",
+    "genres": [
+      "Christmas film",
+      "comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q189600",
+    "name": "The Matrix Reloaded",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Lana Wachowski, Lilly Wachowski",
+    "genres": [
+      "action film",
+      "cyberpunk",
+      "dystopian film",
+      "martial arts film",
+      "science fiction film",
+      "superhero film",
+      "thriller film"
+    ],
+    "subjects": [
+      "telepresence"
+    ]
+  },
+  {
+    "id": "Q220955",
+    "name": "Erin Brockovich",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Steven Soderbergh",
+    "genres": [
+      "biographical film",
+      "drama film"
+    ],
+    "subjects": [
+      "Erin Brockovich",
+      "Hinkley groundwater contamination",
+      "Hodgkin lymphoma",
+      "Wikidata:Wikiproject Curarsi con i dati",
+      "lung cancer"
+    ]
+  },
+  {
+    "id": "Q487978",
+    "name": "Austin Powers: The Spy Who Shagged Me",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Jay Roach",
+    "genres": [
+      "parody film",
+      "spy film"
+    ],
+    "subjects": [
+      "cloning",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q2875",
+    "name": "Gone with the Wind",
+    "kind": "movie",
+    "year": 1939,
+    "credit": "George Cukor, Sam Wood, Victor Fleming",
+    "genres": [
+      "drama film",
+      "historical film",
+      "melodrama",
+      "romance film",
+      "war film"
+    ],
+    "subjects": [
+      "revenge",
+      "slavery in the United States"
+    ]
+  },
+  {
+    "id": "Q373096",
+    "name": "How to Train Your Dragon",
+    "kind": "movie",
+    "year": 2010,
+    "credit": "Chris Sanders, Dean DeBlois",
+    "genres": [
+      "action film",
+      "adventure film",
+      "children's film",
+      "comedy film",
+      "family film",
+      "fantasy film",
+      "medieval film",
+      "monster film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q134430",
+    "name": "Snow White and the Seven Dwarfs",
+    "kind": "movie",
+    "year": 1937,
+    "credit": "Ben Sharpsteen, David Hand, Larry Morey, Percival C. Pearce, Wilfred Jackson, William Cottrell",
+    "genres": [
+      "cinematic fairy tale",
+      "fantasy film",
+      "musical film",
+      "romance film"
+    ],
+    "subjects": [
+      "jealousy",
+      "parent–child relationship",
+      "persecution",
+      "vanity"
+    ]
+  },
+  {
+    "id": "Q274167",
+    "name": "The Exorcist",
+    "kind": "movie",
+    "year": 1973,
+    "credit": "William Friedkin",
+    "genres": [
+      "drama film",
+      "horror film",
+      "mystery film",
+      "satanic film",
+      "supernatural horror film",
+      "thriller film"
+    ],
+    "subjects": [
+      "demon",
+      "exorcism",
+      "supernatural"
+    ]
+  },
+  {
+    "id": "Q190145",
+    "name": "Spider-Man 2",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Sam Raimi",
+    "genres": [
+      "action film",
+      "drama film",
+      "science fiction film",
+      "superhero film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q126699",
+    "name": "Gran Torino",
+    "kind": "movie",
+    "year": 2008,
+    "credit": "Clint Eastwood",
+    "genres": [
+      "crime film",
+      "drama film",
+      "white savior film"
+    ],
+    "subjects": [
+      "forgiveness",
+      "job activity",
+      "lung cancer",
+      "old age",
+      "racism",
+      "self-sacrifice",
+      "sexual assault"
+    ]
+  },
+  {
+    "id": "Q485983",
+    "name": "Shrek 2",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Andrew Adamson, Conrad Vernon, Kelly Asbury",
+    "genres": [
+      "action film",
+      "adventure film",
+      "cinematic fairy tale",
+      "comedy film",
+      "family film",
+      "fantasy comedy",
+      "fantasy film"
+    ],
+    "subjects": [
+      "cat",
+      "fictional potion"
+    ]
+  },
+  {
+    "id": "Q729788",
+    "name": "Hot Fuzz",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Edgar Wright",
+    "genres": [
+      "action film",
+      "buddy film",
+      "comedy film",
+      "crime film",
+      "parody film"
+    ],
+    "subjects": [
+      "serial killer"
+    ]
+  },
+  {
+    "id": "Q161678",
+    "name": "Harry Potter and the Deathly Hallows – Part 1",
+    "kind": "movie",
+    "year": 2010,
+    "credit": "David Yates",
+    "genres": [
+      "action film",
+      "adventure film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q184255",
+    "name": "Million Dollar Baby",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Clint Eastwood",
+    "genres": [
+      "boxing film",
+      "buddy film",
+      "drama film"
+    ],
+    "subjects": [
+      "boxing",
+      "euthanasia"
+    ]
+  },
+  {
+    "id": "Q475693",
+    "name": "Oldboy",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Park Chan-wook",
+    "genres": [
+      "action film",
+      "drama film",
+      "mystery film",
+      "thriller film"
+    ],
+    "subjects": [
+      "chase",
+      "incest",
+      "revenge",
+      "solitude",
+      "suicide"
+    ]
+  },
+  {
+    "id": "Q320588",
+    "name": "Close Encounters of the Third Kind",
+    "kind": "movie",
+    "year": 1977,
+    "credit": "Steven Spielberg",
+    "genres": [
+      "adventure film",
+      "drama film",
+      "science fiction film",
+      "speculative fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "flying saucer"
+    ]
+  },
+  {
+    "id": "Q19347291",
+    "name": "Deadpool",
+    "kind": "movie",
+    "year": 2016,
+    "credit": "Tim Miller",
+    "genres": [
+      "action film",
+      "black comedy film",
+      "erotic film",
+      "superhero film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q156401",
+    "name": "Chicken Run",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Nick Park, Peter Lord",
+    "genres": [
+      "children's film",
+      "comedy film",
+      "family film",
+      "fantasy film"
+    ],
+    "subjects": [
+      "animal husbandry",
+      "domestication",
+      "escape"
+    ]
+  },
+  {
+    "id": "Q232009",
+    "name": "Harry Potter and the Deathly Hallows – Part 2",
+    "kind": "movie",
+    "year": 2011,
+    "credit": "David Yates",
+    "genres": [
+      "adventure film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q110138",
+    "name": "Top Gun",
+    "kind": "movie",
+    "year": 1986,
+    "credit": "Tony Scott",
+    "genres": [
+      "action film",
+      "drama film",
+      "melodrama",
+      "romance film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q639481",
+    "name": "Ed Wood",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Tim Burton",
+    "genres": [
+      "LGBTQ-related film",
+      "biographical film",
+      "comedy film",
+      "drama film"
+    ],
+    "subjects": [
+      "Ed Wood"
+    ]
+  },
+  {
+    "id": "Q209170",
+    "name": "Mary Poppins",
+    "kind": "movie",
+    "year": 1964,
+    "credit": "Robert Stevenson",
+    "genres": [
+      "comedy film",
+      "family film",
+      "fantasy film",
+      "live-action/animated film",
+      "musical film"
+    ],
+    "subjects": [
+      "dysfunctional family",
+      "nanny"
+    ]
+  },
+  {
+    "id": "Q161687",
+    "name": "Harry Potter and the Half-Blood Prince",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "David Yates",
+    "genres": [
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q684150",
+    "name": "Cool Hand Luke",
+    "kind": "movie",
+    "year": 1967,
+    "credit": "Stuart Rosenberg",
+    "genres": [
+      "drama film",
+      "prison film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q221109",
+    "name": "The Butterfly Effect",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Eric Bress, J. Mackye Gruber",
+    "genres": [
+      "crime thriller film",
+      "drama film",
+      "fantasy film",
+      "psychological thriller film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "predestination",
+      "rollback in time"
+    ]
+  },
+  {
+    "id": "Q14920425",
+    "name": "Gone Girl",
+    "kind": "movie",
+    "year": 2014,
+    "credit": "David Fincher",
+    "genres": [
+      "crime film",
+      "crime thriller film",
+      "detective film",
+      "drama film",
+      "mystery film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q550205",
+    "name": "Much Ado About Nothing",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "Kenneth Branagh",
+    "genres": [
+      "romantic comedy"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q110354",
+    "name": "The Great Escape",
+    "kind": "movie",
+    "year": 1963,
+    "credit": "John Sturges",
+    "genres": [
+      "adventure film",
+      "drama film",
+      "historical film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": [
+      "World War II",
+      "flight",
+      "prisoner of war",
+      "prisoner-of-war camp"
+    ]
+  },
+  {
+    "id": "Q1757288",
+    "name": "Mad Max: Fury Road",
+    "kind": "movie",
+    "year": 2015,
+    "credit": "George Miller",
+    "genres": [
+      "action film",
+      "adventure film",
+      "dystopian film",
+      "post-apocalyptic film",
+      "science fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q305250",
+    "name": "Ice Age",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Carlos Saldanha, Chris Wedge",
+    "genres": [
+      "adventure film",
+      "children's film",
+      "comedy film",
+      "family film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q588420",
+    "name": "Magnolia",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Paul Thomas Anderson",
+    "genres": [
+      "drama film"
+    ],
+    "subjects": [
+      "childhood trauma",
+      "coincidence",
+      "failure",
+      "happiness",
+      "loneliness",
+      "loss",
+      "lung cancer",
+      "parent–child relationship",
+      "responsibility",
+      "social role"
+    ]
+  },
+  {
+    "id": "Q775970",
+    "name": "The Full Monty",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Peter Cattaneo",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy drama",
+      "comedy film"
+    ],
+    "subjects": [
+      "dignity",
+      "unemployment"
+    ]
+  },
+  {
+    "id": "Q230552",
+    "name": "Back to the Future Part III",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Robert Zemeckis",
+    "genres": [
+      "Western film",
+      "comedy film",
+      "science fiction film",
+      "teen film",
+      "time-travel film"
+    ],
+    "subjects": [
+      "American frontier",
+      "Wild West",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q16635326",
+    "name": "Ex Machina",
+    "kind": "movie",
+    "year": 2014,
+    "credit": "Alex Garland",
+    "genres": [
+      "arthouse science fiction film",
+      "drama film",
+      "psychological thriller film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "android",
+      "artificial intelligence",
+      "mad scientist",
+      "rogue AI"
+    ]
+  },
+  {
+    "id": "Q219315",
+    "name": "The Hangover",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Todd Phillips",
+    "genres": [
+      "comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q190086",
+    "name": "Some Like It Hot",
+    "kind": "movie",
+    "year": 1959,
+    "credit": "Billy Wilder",
+    "genres": [
+      "LGBTQ-related film",
+      "crime film",
+      "drama film",
+      "gangster film",
+      "musical film",
+      "romantic comedy film",
+      "screwball comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q102235",
+    "name": "Harry Potter and the Order of the Phoenix",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "David Yates",
+    "genres": [
+      "family film",
+      "fantasy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q207130",
+    "name": "The Last Samurai",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Edward Zwick",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "historical film",
+      "ninja film",
+      "war film",
+      "white savior film"
+    ],
+    "subjects": [
+      "Battle of Shiroyama",
+      "Satsuma Rebellion"
+    ]
+  },
+  {
+    "id": "Q623724",
+    "name": "Meet the Parents",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Jay Roach",
+    "genres": [
+      "comedy film",
+      "romantic comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q1206261",
+    "name": "Election",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Alexander Payne",
+    "genres": [
+      "LGBTQ-related film",
+      "teen film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q1313063",
+    "name": "Happy Gilmore",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Dennis Dugan",
+    "genres": [
+      "comedy film"
+    ],
+    "subjects": [
+      "golf"
+    ]
+  },
+  {
+    "id": "Q63026",
+    "name": "The English Patient",
+    "kind": "movie",
+    "year": 1996,
+    "credit": "Anthony Minghella",
+    "genres": [
+      "drama film",
+      "flashback film",
+      "romance film",
+      "spy film",
+      "war film"
+    ],
+    "subjects": [
+      "World War II",
+      "healing",
+      "passion",
+      "war victim"
+    ]
+  },
+  {
+    "id": "Q1187607",
+    "name": "Edge of Tomorrow",
+    "kind": "movie",
+    "year": 2014,
+    "credit": "Doug Liman",
+    "genres": [
+      "dystopian film",
+      "military science fiction",
+      "science fiction action film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "alien invasion",
+      "time loop"
+    ]
+  },
+  {
+    "id": "Q222939",
+    "name": "Jumanji",
+    "kind": "movie",
+    "year": 1995,
+    "credit": "Joe Johnston",
+    "genres": [
+      "action film",
+      "adventure film",
+      "comedy film",
+      "fantasy film"
+    ],
+    "subjects": [
+      "tabletop game",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q180214",
+    "name": "Black Swan",
+    "kind": "movie",
+    "year": 2010,
+    "credit": "Darren Aronofsky",
+    "genres": [
+      "LGBTQ-related film",
+      "drama film",
+      "horror film",
+      "magic realist film",
+      "psychological horror fiction",
+      "psychological thriller film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Swan Lake",
+      "ballet",
+      "doppelgänger",
+      "hallucination",
+      "lesbianism",
+      "perfectionism",
+      "psychosis"
+    ]
+  },
+  {
+    "id": "Q223887",
+    "name": "Face/Off",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "John Woo",
+    "genres": [
+      "action film",
+      "action thriller",
+      "crime film",
+      "thriller film"
+    ],
+    "subjects": [
+      "revenge",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q200396",
+    "name": "Sherlock Holmes",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Guy Ritchie",
+    "genres": [
+      "action film",
+      "adventure film",
+      "buddy cop film",
+      "crime thriller film",
+      "detective film",
+      "mystery film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q862317",
+    "name": "Glory",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "Edward Zwick",
+    "genres": [
+      "drama film",
+      "epic film",
+      "historical film",
+      "war film",
+      "white savior film"
+    ],
+    "subjects": [
+      "54th Regiment Massachusetts Volunteer Infantry",
+      "African Americans",
+      "American Civil War",
+      "comradeship",
+      "racism",
+      "recognition",
+      "slavery in the United States"
+    ]
+  },
+  {
+    "id": "Q691611",
+    "name": "Serenity",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "Joss Whedon",
+    "genres": [
+      "Western film",
+      "action film",
+      "adventure film",
+      "comedy film",
+      "drama film",
+      "dystopian film",
+      "post-apocalyptic film",
+      "science fiction film",
+      "space Western",
+      "speculative fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q288355",
+    "name": "Grosse Pointe Blank",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "George Armitage",
+    "genres": [
+      "action film",
+      "comedy thriller",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q223884",
+    "name": "Hotel Rwanda",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Terry George",
+    "genres": [
+      "biographical film",
+      "drama film"
+    ],
+    "subjects": [
+      "1994 Genocide against Tutsi",
+      "moral courage",
+      "refuge"
+    ]
+  },
+  {
+    "id": "Q42051",
+    "name": "Star Wars: Episode III – Revenge of the Sith",
+    "kind": "movie",
+    "year": 2005,
+    "credit": "George Lucas",
+    "genres": [
+      "action film",
+      "adventure film",
+      "dystopian film",
+      "epic film",
+      "fantasy film",
+      "science fiction film",
+      "space opera"
+    ],
+    "subjects": [
+      "affectional bond",
+      "anxiety",
+      "betrayal",
+      "conflict between good and evil",
+      "coup d'état",
+      "deception",
+      "defection",
+      "emotional vulnerability",
+      "manipulation"
+    ]
+  },
+  {
+    "id": "Q494085",
+    "name": "MASH",
+    "kind": "movie",
+    "year": 1970,
+    "credit": "Robert Altman",
+    "genres": [
+      "American football film",
+      "black comedy film",
+      "comedy drama",
+      "drama film",
+      "war film"
+    ],
+    "subjects": [
+      "Korean War"
+    ]
+  },
+  {
+    "id": "Q291170",
+    "name": "Boogie Nights",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Paul Thomas Anderson",
+    "genres": [
+      "buddy film",
+      "drama film"
+    ],
+    "subjects": [
+      "pornography",
+      "pornography industry"
+    ]
+  },
+  {
+    "id": "Q165394",
+    "name": "Bowling for Columbine",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Michael Moore",
+    "genres": [
+      "documentary film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q272608",
+    "name": "Mulholland Drive",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "David Lynch",
+    "genres": [
+      "LGBTQ-related film",
+      "art film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "experimental film",
+      "fantasy film",
+      "horror film",
+      "independent film",
+      "mystery film",
+      "neo-noir",
+      "psychological drama film",
+      "psychological horror film",
+      "psychological thriller film",
+      "romance film",
+      "surrealist film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "agency",
+      "amnesia",
+      "chance",
+      "discontinuity",
+      "dream and reality",
+      "identity",
+      "liberty",
+      "necessity",
+      "oneirism",
+      "personal identity",
+      "self-concept"
+    ]
+  },
+  {
+    "id": "Q1420651",
+    "name": "Tombstone",
+    "kind": "movie",
+    "year": 1993,
+    "credit": "George P. Cosmatos, Kevin Jarre",
+    "genres": [
+      "Western film",
+      "biographical film",
+      "drama film"
+    ],
+    "subjects": [
+      "Earp Vendetta Ride",
+      "firefight at the O.K. Corral"
+    ]
+  },
+  {
+    "id": "Q219810",
+    "name": "Zombieland",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Ruben Fleischer",
+    "genres": [
+      "comedy horror",
+      "horror film",
+      "post-apocalyptic film",
+      "zombie comedy",
+      "zombie film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q201674",
+    "name": "The Deer Hunter",
+    "kind": "movie",
+    "year": 1978,
+    "credit": "Michael Cimino",
+    "genres": [
+      "anti-war film",
+      "drama film",
+      "epic film",
+      "war drama",
+      "war film"
+    ],
+    "subjects": [
+      "Vietnam War"
+    ]
+  },
+  {
+    "id": "Q502067",
+    "name": "Galaxy Quest",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Dean Parisot",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "parody film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "extraterrestrial life"
+    ]
+  },
+  {
+    "id": "Q26751",
+    "name": "Moon",
+    "kind": "movie",
+    "year": 2009,
+    "credit": "Duncan Jones",
+    "genres": [
+      "adventure film",
+      "arthouse science fiction film",
+      "drama film",
+      "hard science fiction",
+      "science fiction film",
+      "survival film"
+    ],
+    "subjects": [
+      "artificial intelligence",
+      "cloning",
+      "solitude"
+    ]
+  },
+  {
+    "id": "Q190588",
+    "name": "Love Actually",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Richard Curtis",
+    "genres": [
+      "Christmas film",
+      "romantic comedy film",
+      "tragicomedy"
+    ],
+    "subjects": [
+      "romantic love"
+    ]
+  },
+  {
+    "id": "Q29011",
+    "name": "Howl's Moving Castle",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Hayao Miyazaki",
+    "genres": [
+      "adventure film",
+      "anti-war film",
+      "drama film",
+      "fantasy anime and manga",
+      "fantasy film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "beauty",
+      "compassion",
+      "empathy",
+      "magic",
+      "old age",
+      "pacifism",
+      "power of creation",
+      "tradition and modernity",
+      "vanity",
+      "war",
+      "youth and old age"
+    ]
+  },
+  {
+    "id": "Q220780",
+    "name": "Raging Bull",
+    "kind": "movie",
+    "year": 1980,
+    "credit": "Martin Scorsese",
+    "genres": [
+      "action film",
+      "biographical film",
+      "boxing film",
+      "drama film",
+      "historical drama film",
+      "historical film",
+      "neo-noir",
+      "period drama film",
+      "sport film"
+    ],
+    "subjects": [
+      "boxing"
+    ]
+  },
+  {
+    "id": "Q250912",
+    "name": "The Crow",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Alex Proyas",
+    "genres": [
+      "action film",
+      "fantasy film",
+      "superhero film"
+    ],
+    "subjects": [
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q384397",
+    "name": "The African Queen",
+    "kind": "movie",
+    "year": 1951,
+    "credit": "John Huston",
+    "genres": [
+      "drama film",
+      "romantic comedy"
+    ],
+    "subjects": [
+      "World War I",
+      "distinction"
+    ]
+  },
+  {
+    "id": "Q74958",
+    "name": "Blood Diamond",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Edward Zwick",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q913324",
+    "name": "Legends of the Fall",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Edward Zwick",
+    "genres": [
+      "Western film",
+      "drama film",
+      "romance film",
+      "war film"
+    ],
+    "subjects": [
+      "World War I"
+    ]
+  },
+  {
+    "id": "Q679611",
+    "name": "Superbad",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Greg Mottola",
+    "genres": [
+      "comedy film",
+      "coming-of-age film",
+      "high school film",
+      "sex comedy",
+      "teen film"
+    ],
+    "subjects": [
+      "virginity"
+    ]
+  },
+  {
+    "id": "Q1127281",
+    "name": "Dark City",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Alex Proyas",
+    "genres": [
+      "arthouse science fiction film",
+      "dystopian film",
+      "film noir",
+      "horror film",
+      "neo-noir",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": [
+      "amnesia",
+      "extraterrestrial life",
+      "flying saucer",
+      "human nature",
+      "identity",
+      "memory",
+      "personal identity",
+      "soul"
+    ]
+  },
+  {
+    "id": "Q177930",
+    "name": "Enemy of the State",
+    "kind": "movie",
+    "year": 1998,
+    "credit": "Tony Scott",
+    "genres": [
+      "action film",
+      "political thriller film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q650613",
+    "name": "Unbreakable",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "M. Night Shyamalan",
+    "genres": [
+      "detective film",
+      "drama film",
+      "fantasy film",
+      "horror film",
+      "mystery film",
+      "science fiction film",
+      "superhero film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q190135",
+    "name": "The Little Mermaid",
+    "kind": "movie",
+    "year": 1989,
+    "credit": "John Musker, Ron Clements",
+    "genres": [
+      "children's film",
+      "cinematic fairy tale",
+      "fantasy film",
+      "melodrama",
+      "musical film",
+      "romance film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q5196238",
+    "name": "Like Water for Chocolate",
+    "kind": "movie",
+    "year": 1991,
+    "credit": "Alfonso Arau",
+    "genres": [
+      "drama film",
+      "magic realist film",
+      "melodrama",
+      "romance film"
+    ],
+    "subjects": [
+      "Mexican Revolution"
+    ]
+  },
+  {
+    "id": "Q153882",
+    "name": "The Lives of Others",
+    "kind": "movie",
+    "year": 2006,
+    "credit": "Florian Henckel von Donnersmarck",
+    "genres": [
+      "drama film",
+      "political thriller film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Cold War",
+      "Ministerium für Staatssicherheit",
+      "internal conflict",
+      "surveillance",
+      "surveillance state"
+    ]
+  },
+  {
+    "id": "Q221384",
+    "name": "Black Hawk Down",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Ridley Scott",
+    "genres": [
+      "action film",
+      "adventure film",
+      "drama film",
+      "historical drama film",
+      "historical film",
+      "suspense film",
+      "thriller film",
+      "war film"
+    ],
+    "subjects": [
+      "Battle of Mogadishu"
+    ]
+  },
+  {
+    "id": "Q40115",
+    "name": "Chasing Amy",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Kevin Smith",
+    "genres": [
+      "LGBTQ-related film",
+      "comedy drama",
+      "comedy film",
+      "drama film",
+      "romance film",
+      "romantic comedy film"
+    ],
+    "subjects": [
+      "LGBTQ-related film"
+    ]
+  },
+  {
+    "id": "Q258647",
+    "name": "Il Postino: The Postman",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Michael Radford",
+    "genres": [
+      "drama film",
+      "romance film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q6074",
+    "name": "Star Wars: Episode VII – The Force Awakens",
+    "kind": "movie",
+    "year": 2015,
+    "credit": "J. J. Abrams",
+    "genres": [
+      "action film",
+      "adventure film",
+      "fantasy film",
+      "science fiction film",
+      "space opera",
+      "speculative fiction film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q332515",
+    "name": "The Others",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Alejandro Amenábar",
+    "genres": [
+      "drama film",
+      "horror film",
+      "mystery film"
+    ],
+    "subjects": [
+      "afterlife"
+    ]
+  },
+  {
+    "id": "Q471992",
+    "name": "Army of Darkness",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "Sam Raimi",
+    "genres": [
+      "adventure film",
+      "comedy film",
+      "comedy horror",
+      "fantasy film",
+      "horror film",
+      "time-travel film",
+      "zombie film"
+    ],
+    "subjects": [
+      "demon",
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q464032",
+    "name": "Cinema Paradiso",
+    "kind": "movie",
+    "year": 1988,
+    "credit": "Giuseppe Tornatore",
+    "genres": [
+      "coming-of-age film",
+      "drama film"
+    ],
+    "subjects": [
+      "cinema",
+      "cinematography"
+    ]
+  },
+  {
+    "id": "Q193573",
+    "name": "Moulin Rouge!",
+    "kind": "movie",
+    "year": 2001,
+    "credit": "Baz Luhrmann",
+    "genres": [
+      "dance film",
+      "drama film",
+      "melodrama",
+      "musical film",
+      "romance film"
+    ],
+    "subjects": [
+      "Moulin Rouge",
+      "bohemianism",
+      "nightlife",
+      "prostitution",
+      "romantic love",
+      "show business",
+      "star-crossed lovers"
+    ]
+  },
+  {
+    "id": "Q210756",
+    "name": "The Thing",
+    "kind": "movie",
+    "year": 1982,
+    "credit": "John Carpenter",
+    "genres": [
+      "action film",
+      "body horror film",
+      "drama film",
+      "horror film",
+      "monster film",
+      "mystery film",
+      "science fiction film",
+      "science fiction horror film",
+      "splatter film",
+      "survival film",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": [
+      "alien invasion",
+      "extraterrestrial life",
+      "flying saucer"
+    ]
+  },
+  {
+    "id": "Q957323",
+    "name": "Blazing Saddles",
+    "kind": "movie",
+    "year": 1974,
+    "credit": "Mel Brooks",
+    "genres": [
+      "Western film",
+      "comedy film",
+      "parody film",
+      "postmodernist film",
+      "satire"
+    ],
+    "subjects": [
+      "racism in the United States"
+    ]
+  },
+  {
+    "id": "Q200572",
+    "name": "I, Robot",
+    "kind": "movie",
+    "year": 2004,
+    "credit": "Alex Proyas",
+    "genres": [
+      "action film",
+      "cyberpunk",
+      "detective film",
+      "dystopian film",
+      "neo-noir",
+      "science fiction film"
+    ],
+    "subjects": [
+      "AI takeover",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "id": "Q59534",
+    "name": "Planet of the Apes",
+    "kind": "movie",
+    "year": 1968,
+    "credit": "Franklin J. Schaffner",
+    "genres": [
+      "dystopian film",
+      "science fiction film"
+    ],
+    "subjects": [
+      "time travel"
+    ]
+  },
+  {
+    "id": "Q838154",
+    "name": "My Cousin Vinny",
+    "kind": "movie",
+    "year": 1992,
+    "credit": "Jonathan Lynn",
+    "genres": [
+      "comedy film",
+      "trial film"
+    ],
+    "subjects": [
+      "court"
+    ]
+  },
+  {
+    "id": "Q943192",
+    "name": "Fantasia",
+    "kind": "movie",
+    "year": 1940,
+    "credit": "Ben Sharpsteen, Bill Roberts, Ford Beebe, Ford Beebe Jr., Hamilton Luske, James Algar, Jim Handley, Norm Ferguson, Paul Satterfield, Samuel Armstrong, T. Hee, Wilfred Jackson",
+    "genres": [
+      "clay animation",
+      "fantasy film",
+      "live-action/animated film",
+      "musical film",
+      "puppetoon animation"
+    ],
+    "subjects": [
+      "music",
+      "visualization"
+    ]
+  },
+  {
+    "id": "Q478626",
+    "name": "Starship Troopers",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Paul Verhoeven",
+    "genres": [
+      "action film",
+      "dystopian film",
+      "military science fiction",
+      "monster film",
+      "science fiction film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q105993",
+    "name": "Die Hard 2",
+    "kind": "movie",
+    "year": 1990,
+    "credit": "Renny Harlin",
+    "genres": [
+      "Christmas film",
+      "action film",
+      "action thriller",
+      "crime film",
+      "thriller film"
+    ],
+    "subjects": [
+      "aviation",
+      "terrorism"
+    ]
+  },
+  {
+    "id": "Q221586",
+    "name": "Mystic River",
+    "kind": "movie",
+    "year": 2003,
+    "credit": "Clint Eastwood",
+    "genres": [
+      "crime thriller film",
+      "drama film",
+      "mystery film",
+      "neo-noir",
+      "psychological thriller film"
+    ],
+    "subjects": [
+      "The unconscious",
+      "coming to terms with the past",
+      "criminality",
+      "friendship",
+      "loyalty",
+      "revenge"
+    ]
+  },
+  {
+    "id": "Q106440",
+    "name": "Goldfinger",
+    "kind": "movie",
+    "year": 1964,
+    "credit": "Guy Hamilton",
+    "genres": [
+      "action film",
+      "spy film"
+    ],
+    "subjects": [
+      "gambling"
+    ]
+  },
+  {
+    "id": "Q511914",
+    "name": "Hoop Dreams",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Steve James",
+    "genres": [
+      "documentary film"
+    ],
+    "subjects": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "Q646633",
+    "name": "The Patriot",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Roland Emmerich",
+    "genres": [
+      "action film",
+      "drama film",
+      "historical film",
+      "war film"
+    ],
+    "subjects": [
+      "American Revolutionary War"
+    ]
+  },
+  {
+    "id": "Q431252",
+    "name": "Jackie Brown",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Quentin Tarantino",
+    "genres": [
+      "blaxploitation film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "heist film",
+      "independent film",
+      "neo-noir",
+      "suspense film",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q960125",
+    "name": "Animal House",
+    "kind": "movie",
+    "year": 1978,
+    "credit": "John Landis",
+    "genres": [
+      "comedy film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q738456",
+    "name": "Donnie Brasco",
+    "kind": "movie",
+    "year": 1997,
+    "credit": "Mike Newell",
+    "genres": [
+      "biographical film",
+      "crime drama film",
+      "crime film",
+      "crime thriller film",
+      "drama film",
+      "gangster film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Joseph D. Pistone",
+      "covert agent",
+      "mafia"
+    ]
+  },
+  {
+    "id": "Q244315",
+    "name": "There Will Be Blood",
+    "kind": "movie",
+    "year": 2007,
+    "credit": "Paul Thomas Anderson",
+    "genres": [
+      "Western film",
+      "drama film",
+      "epic film",
+      "historical drama film",
+      "historical film",
+      "independent film",
+      "period drama film",
+      "revisionist Western",
+      "thriller film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q220423",
+    "name": "Chocolat",
+    "kind": "movie",
+    "year": 2000,
+    "credit": "Lasse Hallström",
+    "genres": [
+      "drama film",
+      "melodrama",
+      "romance film",
+      "tragicomedy"
+    ],
+    "subjects": [
+      "morality",
+      "mores"
+    ]
+  },
+  {
+    "id": "Q675520",
+    "name": "Maverick",
+    "kind": "movie",
+    "year": 1994,
+    "credit": "Richard Donner",
+    "genres": [
+      "Western film",
+      "comedy film"
+    ],
+    "subjects": [
+      "gambling"
+    ]
+  },
+  {
+    "id": "Q488041",
+    "name": "Witness",
+    "kind": "movie",
+    "year": 1985,
+    "credit": "Peter Weir",
+    "genres": [
+      "crime film",
+      "drama film",
+      "thriller film"
+    ],
+    "subjects": [
+      "Amish"
+    ]
+  },
+  {
+    "id": "Q208592",
+    "name": "Sleepy Hollow",
+    "kind": "movie",
+    "year": 1999,
+    "credit": "Tim Burton",
+    "genres": [
+      "Gothic film",
+      "detective film",
+      "fantasy film",
+      "ghost film",
+      "gothic horror film",
+      "horror film",
+      "mystery film",
+      "slasher film",
+      "supernatural film"
+    ],
+    "subjects": [
+      "criminal investigation",
+      "rationality",
+      "revenge",
+      "supernatural",
+      "witchcraft"
+    ]
+  },
+  {
+    "id": "Q244931",
+    "name": "In Bruges",
+    "kind": "movie",
+    "year": 2008,
+    "credit": "Martin McDonagh",
+    "genres": [
+      "Christmas film",
+      "action film",
+      "buddy film",
+      "comedy film",
+      "crime film",
+      "drama film"
+    ],
+    "subjects": []
+  },
+  {
+    "id": "Q352431",
+    "name": "Adaptation",
+    "kind": "movie",
+    "year": 2002,
+    "credit": "Spike Jonze",
+    "genres": [
+      "comedy film",
+      "drama film"
+    ],
+    "subjects": []
+  }
+]

@@ -1,6 +1,6 @@
 import { render } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import rawCatalog from "./catalog.json";
+import { titles as library, quizFilms } from "./library";
 import { CatalogView } from "./catalog-view";
 import {
   downloadBackup,
@@ -13,11 +13,16 @@ import {
 } from "./diary";
 import { DiaryStore } from "./storage";
 import { recommendations, tasteProfile } from "./taste";
+import { explain, rank } from "./ranker";
+import { useModel } from "./use-model";
+import { Comparison, Share, useFragment } from "./share";
 import { credits, Stars, TitleEditor, TitleRow } from "./titles";
+import "@fontsource-variable/dm-sans";
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
 import "./style.css";
+import { Lab, ModelPreview } from "./lab";
 
-const catalog = rawCatalog as { quiz: string[]; titles: Title[] };
-const quizFilms = catalog.quiz.map((id) => catalog.titles.find((t) => t.id === id)!);
 type View = "welcome" | "discover" | "diary" | "recommendations" | "quiz";
 
 function Quiz({
@@ -86,8 +91,22 @@ function ForYou({
   browse: () => void;
 }) {
   const rated = entries.filter((entry) => entry.rating !== null);
-  const profile = tasteProfile(rated);
-  const picks = recommendations(rated, candidates).slice(0, 10);
+  const profile = [...tasteProfile(rated)].sort(
+    (a, b) => b[1].value - a[1].value || b[1].count - a[1].count || a[0].localeCompare(b[0], "en"),
+  );
+  const { model, retry } = useModel();
+  if (model === undefined && rated.length > 0) {
+    return <section><h1>For you</h1><p role="status">Ranking titles…</p></section>;
+  }
+  const picks = model
+    ? rank(rated, candidates, model).slice(0, 10).map((pick) => ({
+        title: pick.title,
+        detail: explain(pick),
+      }))
+    : recommendations(rated, candidates).slice(0, 10).map(({ title, reasons }) => ({
+        title,
+        detail: `Matches ${reasons.join(" and ")}`,
+      }));
   return (
     <section>
       <h1>For you</h1>
@@ -96,59 +115,68 @@ function ForYou({
           ? `Based on ${rated.length} star rating${rated.length === 1 ? "" : "s"}.`
           : "Rate a film or series to start your recommendations."}
       </p>
-      {picks.length ? (
-        <ul class="title-list">
-          {picks.map(({ title, reasons }) => (
-            <TitleRow
-              key={title.id}
-              title={title}
-              entry={entries.find((e) => e.id === title.id)}
-              detail={`${title.kind === "movie" ? "Film" : "Series"} · Matches ${reasons.join(" and ")}`}
-              open={() => open(title)}
-            />
-          ))}
-        </ul>
-      ) : (
-        <div class="empty">
-          {rated.length > 0 && (
-            <p>
-              No positive matches in the available catalog yet. More ratings can reveal other
-              themes.
-            </p>
-          )}
-          <button onClick={browse}>Browse catalog</button>
-        </div>
+      {model === null && (
+        <p role="status" class="notice">
+          Showing theme matches while the model is unavailable.{" "}
+          <button class="text-button" onClick={retry}>Retry</button>
+        </p>
       )}
-      {profile.size > 0 && (
-        <details>
-          <summary>Taste profile</summary>
-          <table>
-            <thead>
-              <tr>
-                <th>Theme</th>
-                <th>Preference (−1 to +1)</th>
-                <th>Ratings</th>
-              </tr>
-            </thead>
-            <tbody>
-              {[...profile]
-                .sort((a, b) => b[1].value - a[1].value || a[0].localeCompare(b[0], "en"))
-                .map(([name, point]) => (
+      <div class="personal">
+        {picks.length ? (
+          <ul class="title-list">
+            {picks.map(({ title, detail }) => (
+              <TitleRow
+                key={title.id}
+                title={title}
+                entry={entries.find((e) => e.id === title.id)}
+                detail={`${title.kind === "movie" ? "Film" : "Series"} · ${detail}`}
+                open={() => open(title)}
+              />
+            ))}
+          </ul>
+        ) : (
+          <div class="empty">
+            {rated.length > 0 && <p>Rate a film you liked to find more titles like it.</p>}
+            <button onClick={browse}>Browse catalog</button>
+          </div>
+        )}
+        {profile.length > 0 && (
+          <aside class="profile">
+            <h2>Taste profile</h2>
+            <p class="muted">Each theme runs from −1 to +1. The count shows how many ratings shaped it.</p>
+            <table>
+              <thead>
+                <tr><th>Theme</th><th>Preference</th><th>Count</th></tr>
+              </thead>
+              <tbody>
+                {profile.map(([name, point]) => (
                   <tr key={name}>
                     <th scope="row">{name}</th>
-                    <td>{point.value.toFixed(2)}</td>
+                    <td>
+                      {point.value > 0 ? "+" : ""}{point.value.toFixed(2)}
+                      <div class="axis" aria-hidden="true">
+                        <i style={{
+                          width: `${Math.abs(point.value) * 50}%`,
+                          left: `${50 + Math.min(point.value, 0) * 50}%`,
+                          background: point.value < 0 ? "var(--accent)" : "var(--green)",
+                        }} />
+                      </div>
+                    </td>
                     <td>{point.count}</td>
                   </tr>
                 ))}
-            </tbody>
-          </table>
-        </details>
-      )}
+              </tbody>
+            </table>
+            <a href="#lab">How recommendations work ↗</a>
+          </aside>
+        )}
+      </div>
     </section>
   );
 }
 
 function App({ store }: { store: DiaryStore }) {
+  const fragment = useFragment();
   const [state, setState] = useState({ entries: store.entries, onDevice: store.onDevice });
   const [view, setView] = useState<View>(store.entries.length ? "diary" : "welcome");
   const [selected, setSelected] = useState<Title | null>(null);
@@ -171,7 +199,7 @@ function App({ store }: { store: DiaryStore }) {
   const titles = useMemo(
     () => [
       ...new Map(
-        [...catalog.titles, ...discovered, ...state.entries].map((t) => [t.id, t]),
+        [...library, ...discovered, ...state.entries].map((t) => [t.id, t]),
       ).values(),
     ],
     [discovered, state.entries],
@@ -224,6 +252,7 @@ function App({ store }: { store: DiaryStore }) {
     ["diary", "My diary"],
     ["recommendations", "For you"],
   ];
+  if (fragment === "#lab") return <Lab />;
   return (
     <>
       <input
@@ -269,27 +298,24 @@ function App({ store }: { store: DiaryStore }) {
           </div>
         </section>
       )}
+      {fragment.startsWith("#p=") && (
+        <Comparison entries={state.entries} snapshot={fragment.slice(3)} />
+      )}
       {view === "welcome" ? (
-        <section class="welcome">
-          <h1>Your film diary</h1>
-          <p class="intro">
-            Keep your films and series on this device. Take your diary with you as a JSON file.
-          </p>
-          <div class="start-options">
-            <button onClick={chooseFile}>
-              <strong>Import diary</strong>
-              <small>Restore a saved JSON file</small>
-            </button>
-            <button onClick={() => navigate("quiz")}>
-              <strong>Start quick quiz</strong>
-              <small>Rate ten familiar films</small>
-            </button>
-            <button onClick={() => navigate("discover")}>
-              <strong>Browse catalog</strong>
-              <small>Find films and series yourself</small>
-            </button>
-          </div>
-        </section>
+        <>
+          <section class="welcome">
+            <h1>Find your next<br /><em>favorite film.</em></h1>
+            <p>Keep a private film diary and get recommendations based on your ratings.</p>
+            <div class="start-options">
+              <button class="begin" onClick={() => navigate("quiz")}>
+                Start quick quiz <span aria-hidden="true">→</span>
+              </button>
+              <button onClick={() => navigate("discover")}>Browse catalog</button>
+            </div>
+            <button class="restore" onClick={chooseFile}>Import diary from JSON</button>
+          </section>
+          <ModelPreview />
+        </>
       ) : (
         <>
           <div class="toolbar">
@@ -305,6 +331,7 @@ function App({ store }: { store: DiaryStore }) {
               ))}
             </nav>
             <div class="actions">
+              {state.entries.some((entry) => entry.rating !== null) && <Share entries={state.entries} />}
               <button onClick={chooseFile}>Import JSON</button>
               <button
                 onClick={async () => {

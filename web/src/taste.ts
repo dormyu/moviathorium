@@ -40,6 +40,8 @@ const themes: [string, RegExp][] = [
   ["The supernatural", /supernatural|paranormal|ghost|vampire|witchcraft/i],
 ];
 
+export const themeNames = themes.map(([name]) => name);
+
 export function features(title: Title): [string, number][] {
   const result: [string, number][] = [];
   for (const [name, pattern] of themes) {

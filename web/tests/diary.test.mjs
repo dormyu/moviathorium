@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { readBackup, mergeEntries } from "../src/diary.ts";
 import { recommendations, tasteProfile } from "../src/taste.ts";
+import { titles } from "../src/library.ts";
 
 const film = (id, subjects, rating = null) => ({
   id,
@@ -22,14 +23,17 @@ const gravity = film("Gravity", ["space", "survival"]);
 
 test("ships ten distinct quiz films and portable metadata for every catalog title", () => {
   const catalog = JSON.parse(readFileSync(new URL("../src/catalog.json", import.meta.url), "utf8"));
-  const ids = new Set(catalog.titles.map((title) => title.id));
-  assert.equal(ids.size, catalog.titles.length);
+  const ids = new Set(titles.map((title) => title.id));
+  assert.equal(ids.size, titles.length);
+  const links = JSON.parse(readFileSync(new URL("../../ml/imdb.json", import.meta.url), "utf8"));
+  assert.equal(new Set(Object.values(links)).size, 384);
+  assert.ok(Object.keys(links).every((id) => ids.has(id)));
   assert.equal(new Set(catalog.quiz).size, 10);
   assert.equal(catalog.quiz.length, 10);
   for (const id of catalog.quiz) {
     assert.equal(catalog.titles.find((title) => title.id === id)?.kind, "movie");
   }
-  const entries = catalog.titles.map((title) => ({ ...title, watched: false, rating: null, note: "" }));
+  const entries = titles.map((title) => ({ ...title, watched: false, rating: null, note: "" }));
   assert.deepEqual(readBackup(JSON.stringify({ format: "moviathorium", version: 1, entries })), entries);
 });
 

@@ -82,7 +82,7 @@ const candidates = [
 
 const fetchCatalog: typeof fetch = async (input, options) => {
   const headers = new Headers(options?.headers);
-  headers.set("User-Agent", "Moviathorium/0.1 (https://github.com/dormyu/moviathorium)");
+  headers.set("User-Agent", "Moviathorium/0.2 (https://github.com/dormyu/moviathorium)");
   for (let attempt = 0; ; attempt++) {
     await wait(1500);
     const response = await fetch(input, {

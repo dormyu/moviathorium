@@ -32,7 +32,7 @@ async function request<T>(
   const response = await fetcher(url, {
     credentials: "omit",
     signal,
-    headers: { "Api-User-Agent": "Moviathorium/0.1 (https://github.com/dormyu/moviathorium)" },
+    headers: { "Api-User-Agent": "Moviathorium/0.2 (https://github.com/dormyu/moviathorium)" },
   });
   if (!response.ok) throw new Error(`Wikidata returned HTTP ${response.status}.`);
   const data = await response.json();

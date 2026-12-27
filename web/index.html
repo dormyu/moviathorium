@@ -3,22 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f4ed" />
+    <meta name="theme-color" content="#f8f6f0" />
+    <meta name="description" content="A private film diary with explainable movie recommendations. Explore a hybrid EASE model, rate films and compare tastes with friends." />
     <link rel="icon" href="data:," />
-    <title>Moviathorium · Film diary</title>
+    <title>Moviathorium · Personal film recommendations</title>
   </head>
   <body>
     <header class="masthead">
-      <span class="wordmark" role="img" aria-label="Moviathorium">
+      <a class="wordmark" href="./" aria-label="Moviathorium">
         <span class="element molybdenum" data-number="42" title="Molybdenum" aria-hidden="true"
           >Mo</span
         ><span aria-hidden="true">via</span
         ><span class="element thorium" data-number="90" title="Thorium" aria-hidden="true">Th</span
         ><span aria-hidden="true">orium</span>
-      </span>
-      <a href="https://github.com/dormyu/moviathorium" aria-label="Moviathorium on GitHub"
-        >GitHub</a
-      >
+      </a>
+      <div class="mast-links">
+        <a href="#lab">Model lab</a>
+        <a href="https://github.com/dormyu/moviathorium" aria-label="Moviathorium on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
     <main id="app"><p role="status">Opening your diary…</p></main>
     <script type="module" src="/src/main.tsx"></script>

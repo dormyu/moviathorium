@@ -8,3 +8,5 @@ __pycache__/
 test-results/
 .env
 .env.local
+ml/.cache/
+ml/ml-32m*
