@@ -2,12 +2,13 @@
 
 The experiment uses the [MovieLens 32M release](https://grouplens.org/datasets/movielens/32m/) and a checked-in snapshot of [Wikidata statements](https://www.wikidata.org/wiki/Wikidata:Licensing). It requires Python 3.12, uv, Node 24 and about 1 GB of temporary disk space. Node runs the same TypeScript feature extractor as the browser.
 
-From this directory, with the original archive downloaded from GroupLens, run
+From this directory, run
 
 ```sh
 uv sync --locked
 uv run --no-sync python -m pytest -q
-uv run --no-sync python train.py /path/to/ml-32m.zip
+node download.mjs
+uv run --no-sync python train.py ml-32m.zip
 git diff --exit-code -- ../web/src/model.json ../web/src/benchmark.json ../web/tests/reference.json
 ```
 
