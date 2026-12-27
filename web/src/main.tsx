@@ -91,7 +91,9 @@ function ForYou({
   browse: () => void;
 }) {
   const rated = entries.filter((entry) => entry.rating !== null);
-  const profile = tasteProfile(rated);
+  const profile = [...tasteProfile(rated)].sort(
+    (a, b) => b[1].value - a[1].value || b[1].count - a[1].count || a[0].localeCompare(b[0], "en"),
+  );
   const { model, retry } = useModel();
   if (model === undefined && rated.length > 0) {
     return <section><h1>For you</h1><p role="status">Ranking titles…</p></section>;
@@ -119,54 +121,56 @@ function ForYou({
           <button class="text-button" onClick={retry}>Retry</button>
         </p>
       )}
-      {picks.length ? (
-        <ul class="title-list">
-          {picks.map(({ title, detail }) => (
-            <TitleRow
-              key={title.id}
-              title={title}
-              entry={entries.find((e) => e.id === title.id)}
-              detail={`${title.kind === "movie" ? "Film" : "Series"} · ${detail}`}
-              open={() => open(title)}
-            />
-          ))}
-        </ul>
-      ) : (
-        <div class="empty">
-          {rated.length > 0 && (
-            <p>
-              No positive matches in the available catalog yet. More ratings can reveal other
-              themes.
-            </p>
-          )}
-          <button onClick={browse}>Browse catalog</button>
-        </div>
-      )}
-      {profile.size > 0 && (
-        <details>
-          <summary>Taste profile</summary>
-          <table>
-            <thead>
-              <tr>
-                <th>Theme</th>
-                <th>Preference (−1 to +1)</th>
-                <th>Ratings</th>
-              </tr>
-            </thead>
-            <tbody>
-              {[...profile]
-                .sort((a, b) => b[1].value - a[1].value || a[0].localeCompare(b[0], "en"))
-                .map(([name, point]) => (
+      <div class="personal">
+        {picks.length ? (
+          <ul class="title-list">
+            {picks.map(({ title, detail }) => (
+              <TitleRow
+                key={title.id}
+                title={title}
+                entry={entries.find((e) => e.id === title.id)}
+                detail={`${title.kind === "movie" ? "Film" : "Series"} · ${detail}`}
+                open={() => open(title)}
+              />
+            ))}
+          </ul>
+        ) : (
+          <div class="empty">
+            {rated.length > 0 && <p>Rate a film you liked to find more titles like it.</p>}
+            <button onClick={browse}>Browse catalog</button>
+          </div>
+        )}
+        {profile.length > 0 && (
+          <aside class="profile">
+            <h2>Taste profile</h2>
+            <p class="muted">Each theme runs from −1 to +1. The count shows how many ratings shaped it.</p>
+            <table>
+              <thead>
+                <tr><th>Theme</th><th>Preference</th><th>Count</th></tr>
+              </thead>
+              <tbody>
+                {profile.map(([name, point]) => (
                   <tr key={name}>
                     <th scope="row">{name}</th>
-                    <td>{point.value.toFixed(2)}</td>
+                    <td>
+                      {point.value > 0 ? "+" : ""}{point.value.toFixed(2)}
+                      <div class="axis" aria-hidden="true">
+                        <i style={{
+                          width: `${Math.abs(point.value) * 50}%`,
+                          left: `${50 + Math.min(point.value, 0) * 50}%`,
+                          background: point.value < 0 ? "var(--accent)" : "var(--green)",
+                        }} />
+                      </div>
+                    </td>
                     <td>{point.count}</td>
                   </tr>
                 ))}
-            </tbody>
-          </table>
-        </details>
-      )}
+              </tbody>
+            </table>
+            <a href="#lab">How recommendations work ↗</a>
+          </aside>
+        )}
+      </div>
     </section>
   );
 }

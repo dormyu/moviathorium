@@ -486,9 +486,62 @@ dialog h2 {
   float: right;
   margin-left: 1rem;
 }
-summary {
-  color: var(--green);
-  padding: 0.6rem 0;
+.personal {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(21rem, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+.personal ul {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.profile {
+  background: #e9eee7;
+  padding: clamp(1.1rem, 2.3vw, 1.7rem);
+  border-radius: 0.8rem;
+}
+.profile h2 {
+  margin: 0 0 0.75rem;
+}
+.profile p,
+.profile a {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.profile table {
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+.profile table tr > :nth-child(2) {
+  text-align: center;
+  width: 34%;
+}
+.profile table tr > :last-child {
+  text-align: right;
+}
+.axis {
+  background: #cfdad3;
+  height: 0.3rem;
+  position: relative;
+  margin-top: 0.3rem;
+}
+.axis::after {
+  content: "";
+  position: absolute;
+  top: -0.1rem;
+  bottom: -0.1rem;
+  left: 50%;
+  border-left: 1px solid var(--ink);
+}
+.axis i {
+  position: absolute;
+  height: 100%;
+}
+@media (max-width: 48rem) {
+  .personal {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 table {
   width: 100%;
